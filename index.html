@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资讯雷达 · 自动更新的资讯推荐平台</title>
+<style>
+/* SECTION: base */
+:root{
+  --bg:#0b1020; --bg2:#0e1530; --card:#141b33; --card2:#1a2342;
+  --line:#232d52; --text:#e8ecf8; --muted:#93a0c2; --dim:#5d6a8f;
+  --accent:#38bdf8; --accent2:#818cf8; --hot:#fb7185; --ok:#34d399; --bad:#f87171;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:radial-gradient(1200px 600px at 80% -10%, #16204a 0%, var(--bg) 55%) fixed, var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.6; min-height:100vh;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+button{font-family:inherit;cursor:pointer}
+a{color:inherit;text-decoration:none}
+
+/* SECTION: header */
+.site-header{padding:28px 0 18px;border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(56,189,248,.05),transparent)}
+.header-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;min-width:0}
+.radar{width:44px;height:44px;flex:none;position:relative}
+.radar svg{width:100%;height:100%;display:block}
+.radar .sweep{transform-origin:22px 22px;animation:sweep 4s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.brand h1{font-size:clamp(20px,3vw,26px);letter-spacing:1px;
+  background:linear-gradient(90deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .tagline{font-size:12px;color:var(--muted);letter-spacing:2px}
+.header-meta{margin-left:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#update-time{font-size:12px;color:var(--muted)}
+#refresh-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--text);font-size:14px;
+  transition:border-color .2s,background .2s}
+#refresh-btn:hover{border-color:var(--accent);background:var(--card2)}
+#refresh-btn.loading svg{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* SECTION: banner */
+#fallback-banner{display:none;margin:14px 0 0;padding:10px 14px;border-radius:10px;font-size:13px;
+  background:rgba(251,113,133,.1);border:1px solid rgba(251,113,133,.35);color:#fda4af}
+#fallback-banner.show{display:block}
+
+/* SECTION: toolbar */
+.toolbar{position:sticky;top:0;z-index:20;padding:14px 0;margin-top:14px;
+  background:rgba(11,16,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.toolbar-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#cat-chips{display:flex;gap:8px;flex-wrap:wrap;min-width:0}
+.chip{min-height:36px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--muted);font-size:13px;transition:all .2s;white-space:nowrap}
+.chip:hover{color:var(--text);border-color:var(--accent)}
+.chip.active{background:linear-gradient(90deg,rgba(56,189,248,.2),rgba(129,140,248,.2));
+  border-color:var(--accent);color:var(--text)}
+.toolbar-right{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0}
+.sort-toggle{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;flex:none}
+.sort-toggle button{min-height:36px;padding:6px 14px;background:var(--card);border:none;color:var(--muted);font-size:13px}
+.sort-toggle button.active{background:var(--accent);color:#06121f;font-weight:600}
+#search{min-height:36px;width:200px;max-width:100%;padding:6px 12px;border-radius:10px;
+  border:1px solid var(--line);background:var(--card);color:var(--text);font-size:16px;outline:none}
+#search:focus{border-color:var(--accent)}
+#search::placeholder{color:var(--dim)}
+
+/* SECTION: stats */
+.stats{display:flex;gap:18px;flex-wrap:wrap;padding:14px 2px 4px;font-size:13px;color:var(--muted)}
+.stats b{color:var(--accent);font-weight:600}
+
+/* SECTION: grid */
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;padding:14px 0 30px}
+.card{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);
+  border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0;
+  transition:transform .2s,border-color .2s,box-shadow .2s;animation:fadein .35s ease both}
+.card:hover{transform:translateY(-3px);border-color:rgba(56,189,248,.5);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px}
+.cat{padding:2px 10px;border-radius:999px;background:rgba(56,189,248,.12);color:var(--accent);border:1px solid rgba(56,189,248,.3)}
+.cat[data-cat="商业创投"]{background:rgba(129,140,248,.12);color:var(--accent2);border-color:rgba(129,140,248,.35)}
+.cat[data-cat="国际资讯"]{background:rgba(52,211,153,.1);color:var(--ok);border-color:rgba(52,211,153,.3)}
+.cat[data-cat="开发者"]{background:rgba(251,191,36,.1);color:#fbbf24;border-color:rgba(251,191,36,.3)}
+.src{color:var(--muted)}
+.hot-badge{margin-left:auto;padding:2px 8px;border-radius:6px;font-size:11px;font-weight:700;letter-spacing:1px;
+  background:rgba(251,113,133,.15);color:var(--hot);border:1px solid rgba(251,113,133,.4)}
+.title{font-size:15.5px;line-height:1.5;font-weight:600;min-width:0}
+.title a{display:block;overflow-wrap:anywhere}
+.title a:hover{color:var(--accent)}
+.summary{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.card-bottom{margin-top:auto;display:flex;align-items:center;gap:10px;font-size:12px;color:var(--dim)}
+.score-wrap{margin-left:auto;display:flex;align-items:center;gap:6px}
+.score-bar{width:52px;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.score-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.score-num{color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* SECTION: states */
+#empty{display:none;text-align:center;padding:60px 20px;color:var(--muted)}
+#empty.show{display:block}
+#empty .big{font-size:40px;margin-bottom:10px;opacity:.6}
+#loading{display:none;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;padding:14px 0 30px}
+#loading.show{display:grid}
+.skeleton{height:180px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(100deg,var(--card) 40%,var(--card2) 50%,var(--card) 60%);
+  background-size:200% 100%;animation:shimmer 1.4s infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+
+/* SECTION: footer */
+.site-footer{border-top:1px solid var(--line);padding:22px 0 40px;margin-top:10px}
+.footer-title{font-size:13px;color:var(--muted);margin-bottom:10px;letter-spacing:1px}
+#source-list{display:flex;gap:10px;flex-wrap:wrap}
+.source-item{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);
+  padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.dot{width:7px;height:7px;border-radius:50%;flex:none}
+.dot.ok{background:var(--ok)} .dot.bad{background:var(--bad)}
+.footer-note{margin-top:14px;font-size:12px;color:var(--dim);line-height:1.8}
+
+/* SECTION: responsive */
+@media (max-width:720px){
+  .wrap{padding:0 14px}
+  .header-meta{margin-left:0;width:100%}
+  .toolbar-right{margin-left:0;width:100%}
+  #search{flex:1;width:auto;min-width:0}
+  #cat-chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;width:100%}
+  #cat-chips::-webkit-scrollbar{display:none}
+  .chip{min-height:44px;display:inline-flex;align-items:center}
+  .sort-toggle button{min-height:44px}
+  #refresh-btn{min-height:44px}
+}
+</style>
+</head>
+<body>
+
+<!-- SECTION: header -->
+<header class="site-header">
+  <div class="wrap header-row">
+    <div class="logo">
+      <div class="radar" aria-hidden="true">
+        <svg viewBox="0 0 44 44" fill="none">
+          <circle cx="22" cy="22" r="20" stroke="#232d52" stroke-width="1.5"/>
+          <circle cx="22" cy="22" r="13" stroke="#232d52" stroke-width="1"/>
+          <circle cx="22" cy="22" r="6" stroke="#232d52" stroke-width="1"/>
+          <g class="sweep"><path d="M22 22 L22 2 A20 20 0 0 1 36 8 Z" fill="rgba(56,189,248,.25)"/>
+          <line x1="22" y1="22" x2="22" y2="2" stroke="#38bdf8" stroke-width="1.5"/></g>
+          <circle cx="22" cy="22" r="2.5" fill="#38bdf8"/>
+          <circle cx="30" cy="14" r="2" fill="#fb7185"/>
+        </svg>
+      </div>
+      <div class="brand">
+        <h1>资讯雷达</h1>
+        <div class="tagline">自动聚合 · 热度推荐 · 定时更新</div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span id="update-time">正在加载数据…</span>
+      <button id="refresh-btn" type="button">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.6-6.3"/><path d="M21 3v6h-6"/></svg>
+        刷新
+      </button>
+    </div>
+  </div>
+  <div class="wrap"><div id="fallback-banner" role="status"></div></div>
+</header>
+
+<!-- SECTION: toolbar -->
+<nav class="toolbar">
+  <div class="wrap toolbar-row">
+    <div id="cat-chips" role="tablist" aria-label="资讯分类"></div>
+    <div class="toolbar-right">
+      <div class="sort-toggle" role="group" aria-label="排序方式">
+        <button type="button" data-sort="score" class="active" aria-pressed="true">推荐</button>
+        <button type="button" data-sort="time" aria-pressed="false">最新</button>
+      </div>
+      <input id="search" type="search" placeholder="搜索标题 / 摘要 / 来源…" aria-label="搜索资讯">
+    </div>
+  </div>
+</nav>
+
+<!-- SECTION: stats -->
+<div class="wrap stats">
+  <span>收录 <b id="stat-count">0</b> 条</span>
+  <span>来源 <b id="stat-sources">0</b> 个</span>
+  <span>数据更新于 <b id="stat-updated">—</b></span>
+</div>
+
+<!-- SECTION: content -->
+<main class="wrap">
+  <div id="loading" class="show" aria-hidden="true">
+    <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+  </div>
+  <div id="grid" aria-live="polite"></div>
+  <div id="empty"><div class="big">◎</div><p>没有匹配的资讯，换个分类或关键词试试</p></div>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-title">数据来源状态</div>
+    <div id="source-list"></div>
+    <p class="footer-note">
+      本站为静态页面，资讯数据由 GitHub Actions 定时任务每 2 小时自动抓取公开 RSS 源生成，页面每 10 分钟自动检查更新。<br>
+      推荐分由资讯新鲜度与来源权重计算，仅供排序参考；所有内容版权归原来源所有，点击卡片可跳转原文。
+    </p>
+  </div>
+</footer>
+
+<!-- SECTION: card-template -->
+<template id="card-tpl">
+  <article class="card">
+    <div class="card-top">
+      <span class="cat"></span>
+      <span class="src"></span>
+      <span class="hot-badge" hidden>HOT</span>
+    </div>
+    <h3 class="title"><a class="link" target="_blank" rel="noopener noreferrer"></a></h3>
+    <p class="summary"></p>
+    <div class="card-bottom">
+      <time class="time"></time>
+      <span class="score-wrap">
+        <span class="score-bar"><span class="score-fill"></span></span>
+        <span class="score-num"></span>
+      </span>
+    </div>
+  </article>
+</template>
+
+<script>
+// SECTION: fallback-data
+// 内置示例数据：仅在无法加载 data.json 时展示（如直接双击打开本文件），页面会明确提示。
+var FALLBACK = (function () {
+  var now = Date.now();
+  function iso(h) { return new Date(now - h * 3600000).toISOString(); }
+  return {
+    generatedAt: null, demo: true,
+    sources: [
+      { name: 'IT之家', category: '科技数码', ok: false, count: 0 },
+      { name: 'Hacker News', category: '开发者', ok: false, count: 0 }
+    ],
+    items: [
+      { title: '示例：科技数码类资讯卡片展示效果', link: 'https://www.ithome.com/', source: 'IT之家', category: '科技数码', summary: '这是内置示例数据。网站部署后，此处会自动替换为定时抓取的真实资讯，包含标题、摘要、来源与发布时间。', publishedAt: iso(1), score: 92 },
+      { title: '示例：商业创投类资讯卡片展示效果', link: 'https://36kr.com/', source: '36氪', category: '商业创投', summary: '推荐排序按热度分排列，可切换到最新排序按发布时间查看，也可以用上方搜索框过滤内容。', publishedAt: iso(3), score: 85 },
+      { title: '示例：国际资讯类资讯卡片展示效果', link: 'https://www.bbc.com/zhongwen/simp', source: 'BBC 中文', category: '国际资讯', summary: '分类标签支持一键切换，手机上分类栏可以横向滑动，卡片网格会自动适配屏幕宽度。', publishedAt: iso(6), score: 78 },
+      { title: '示例：开发者类资讯卡片展示效果', link: 'https://news.ycombinator.com/', source: 'Hacker News', category: '开发者', summary: '数据由 GitHub Actions 每 2 小时自动更新一次，页面打开后每 10 分钟自动检查新数据，无需手动刷新。', publishedAt: iso(10), score: 70 },
+      { title: '示例：热度较高的资讯会显示 HOT 标记', link: 'https://sspai.com/', source: '少数派', category: '科技数码', summary: '热度分由发布时间和来源权重计算，分数越高排序越靠前，卡片右下角有热度条。', publishedAt: iso(14), score: 64 },
+      { title: '示例：点击任意卡片可跳转原文', link: 'https://www.solidot.org/', source: 'Solidot', category: '科技数码', summary: '所有资讯均附带原文链接，在新标签页打开。本示例数据仅用于演示界面，不代表真实新闻。', publishedAt: iso(20), score: 55 }
+    ]
+  };
+})();
+
+// SECTION: state
+var state = { data: null, cat: '全部', sort: 'score', q: '' };
+var CAT_ORDER = ['科技数码', '商业创投', '国际资讯', '开发者'];
+var grid = document.getElementById('grid');
+var tpl = document.getElementById('card-tpl');
+var loading = document.getElementById('loading');
+var empty = document.getElementById('empty');
+var banner = document.getElementById('fallback-banner');
+
+// SECTION: helpers
+function relTime(isoStr) {
+  var t = Date.parse(isoStr);
+  if (isNaN(t)) return '时间未知';
+  var diff = Date.now() - t;
+  if (diff < 0) diff = 0;
+  var m = Math.floor(diff / 60000);
+  if (m < 1) return '刚刚';
+  if (m < 60) return m + ' 分钟前';
+  var h = Math.floor(m / 60);
+  if (h < 24) return h + ' 小时前';
+  var d = Math.floor(h / 24);
+  if (d < 7) return d + ' 天前';
+  return new Date(t).toLocaleDateString('zh-CN');
+}
+function fmtClock(isoStr) {
+  var t = Date.parse(isoStr);
+  if (isNaN(t)) return '—';
+  return new Date(t).toLocaleString('zh-CN', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
+}
+
+// SECTION: data-loading
+function loadData(silent) {
+  var btn = document.getElementById('refresh-btn');
+  if (!silent) btn.classList.add('loading');
+  return fetch('data.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function (json) {
+      if (!json || !Array.isArray(json.items)) throw new Error('bad payload');
+      state.data = json;
+      banner.classList.remove('show');
+    })
+    .catch(function () {
+      if (!state.data) {
+        state.data = FALLBACK;
+        banner.textContent = '当前展示内置示例数据（未能加载 data.json）。部署到 GitHub Pages 后，这里会自动显示定时抓取的真实资讯。';
+        banner.classList.add('show');
+      }
+    })
+    .then(function () {
+      btn.classList.remove('loading');
+      loading.classList.remove('show');
+      renderMeta();
+      renderChips();
+      render();
+    });
+}
+
+// SECTION: meta-render
+function renderMeta() {
+  var d = state.data;
+  document.getElementById('stat-count').textContent = d.items.length;
+  var okSources = (d.sources || []).filter(function (s) { return s.ok; }).length;
+  document.getElementById('stat-sources').textContent = okSources || (d.sources || []).length;
+  document.getElementById('stat-updated').textContent = d.demo ? '示例数据' : fmtClock(d.generatedAt);
+  document.getElementById('update-time').textContent = d.demo
+    ? '示例数据 · 等待真实数据接入'
+    : '数据更新于 ' + fmtClock(d.generatedAt);
+  var list = document.getElementById('source-list');
+  list.textContent = '';
+  (d.sources || []).forEach(function (s) {
+    var item = document.createElement('span');
+    item.className = 'source-item';
+    var dot = document.createElement('span');
+    dot.className = 'dot ' + (s.ok ? 'ok' : 'bad');
+    var label = document.createElement('span');
+    label.textContent = s.name + (s.ok ? ' · ' + s.count + ' 条' : ' · 抓取失败');
+    item.appendChild(dot);
+    item.appendChild(label);
+    list.appendChild(item);
+  });
+}
+
+// SECTION: chips
+function renderChips() {
+  var box = document.getElementById('cat-chips');
+  var cats = ['全部'];
+  var present = {};
+  state.data.items.forEach(function (it) { present[it.category] = true; });
+  CAT_ORDER.forEach(function (c) { if (present[c]) cats.push(c); });
+  Object.keys(present).forEach(function (c) { if (cats.indexOf(c) === -1) cats.push(c); });
+  if (cats.indexOf(state.cat) === -1) state.cat = '全部';
+  box.textContent = '';
+  cats.forEach(function (c) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip' + (c === state.cat ? ' active' : '');
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-selected', c === state.cat ? 'true' : 'false');
+    b.textContent = c;
+    b.addEventListener('click', function () { state.cat = c; renderChips(); render(); });
+    box.appendChild(b);
+  });
+}
+
+// SECTION: card-render
+function render() {
+  var q = state.q.trim().toLowerCase();
+  var items = state.data.items.filter(function (it) {
+    if (state.cat !== '全部' && it.category !== state.cat) return false;
+    if (!q) return true;
+    return (it.title + ' ' + (it.summary || '') + ' ' + it.source).toLowerCase().indexOf(q) !== -1;
+  });
+  items.sort(state.sort === 'score'
+    ? function (a, b) { return b.score - a.score; }
+    : function (a, b) { return Date.parse(b.publishedAt) - Date.parse(a.publishedAt); });
+
+  grid.textContent = '';
+  empty.classList.toggle('show', items.length === 0);
+  var frag = document.createDocumentFragment();
+  items.forEach(function (it, i) {
+    var node = tpl.content.cloneNode(true);
+    var card = node.querySelector('.card');
+    card.style.animationDelay = Math.min(i * 30, 300) + 'ms';
+    var cat = node.querySelector('.cat');
+    cat.textContent = it.category;
+    cat.dataset.cat = it.category;
+    node.querySelector('.src').textContent = it.source;
+    var badge = node.querySelector('.hot-badge');
+    if (state.sort === 'score' && it.score >= 85) badge.hidden = false;
+    var a = node.querySelector('.link');
+    a.textContent = it.title;
+    a.href = it.link;
+    var sum = node.querySelector('.summary');
+    sum.textContent = it.summary || '暂无摘要，点击标题查看原文。';
+    var time = node.querySelector('.time');
+    time.textContent = relTime(it.publishedAt);
+    time.dateTime = it.publishedAt;
+    node.querySelector('.score-fill').style.width = Math.max(2, Math.min(100, it.score)) + '%';
+    node.querySelector('.score-num').textContent = it.score;
+    frag.appendChild(node);
+  });
+  grid.appendChild(frag);
+}
+
+// SECTION: events
+document.querySelectorAll('.sort-toggle button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    state.sort = b.dataset.sort;
+    document.querySelectorAll('.sort-toggle button').forEach(function (x) {
+      var on = x === b;
+      x.classList.toggle('active', on);
+      x.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    render();
+  });
+});
+var searchTimer = null;
+document.getElementById('search').addEventListener('input', function (e) {
+  clearTimeout(searchTimer);
+  var v = e.target.value;
+  searchTimer = setTimeout(function () { state.q = v; render(); }, 150);
+});
+document.getElementById('refresh-btn').addEventListener('click', function () { loadData(false); });
+setInterval(function () { loadData(true); }, 600000);
+
+// SECTION: init
+loadData(false);
+</script>
+</body>
+</html>

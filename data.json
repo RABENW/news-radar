@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T07:03:48.621Z",
+ "generatedAt": "2026-12-28T19:16:22.746Z",
  "sources": [
   {
    "name": "IT之家",
@@ -11,7 +11,7 @@
    "name": "Solidot",
    "category": "科技数码",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "少数派",
@@ -36,7 +36,7 @@
    "name": "虎嗅",
    "category": "商业创投",
    "ok": true,
-   "count": 25
+   "count": 5
   },
   {
    "name": "TechCrunch",
@@ -71,112 +71,670 @@
  ],
  "items": [
   {
-   "title": "历时 6 小时 9 分钟，两名宇航员成功拆换国际空间站 354 公斤故障冷却泵模块",
-   "link": "https://www.ithome.com/1/048/452.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"33f6\">IT之家 12 月 28 日消息，据 <span class=\"link-text-start-with-http\">Space.com</span> 报道，美国国家航空航天局（NASA）宇航员阿尼尔 · 梅农（Anil Menon）与加拿大航天局（CSA）宇航员约书亚 · 库特里克（Joshua Kutryk）于美",
-   "publishedAt": "2026-12-28T06:52:06.000Z",
-   "score": 99
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=510",
+   "publishedAt": "2026-12-28T18:06:20.000Z",
+   "score": 96
   },
   {
-   "title": "王传福要求比亚迪所有高管“只能夸同行”：过头的话不能说，尽可能不要评价同行或者竞品",
-   "link": "https://www.ithome.com/1/048/450.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"1a77\">IT之家 12 月 28 日消息，比亚迪集团-品牌及公关处总经理李云飞在接受采访时透露，集团董事长兼总裁王传福要求所有高管，无论是发布会还是采访，<strong>对外讲话一定要客观、要准确</strong>，过头的话不能说，尽可能不要评价同行或者竞品。</p><p data-vmark=\"6c4b\">根据要求，如果憋",
-   "publishedAt": "2026-12-28T06:49:22.000Z",
-   "score": 99
+   "title": "File descriptors with strings attached",
+   "link": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/ Comments URL: https://news.ycombinator.com/item?id=51090522 Points: 13 # Comments: 1",
+   "publishedAt": "2026-12-28T17:03:47.000Z",
+   "score": 93
   },
   {
-   "title": "OPPO 钱包优行卡 · 北京互通卡上线：畅行全国公交地铁，免开卡费、无需充值",
-   "link": "https://www.ithome.com/1/048/449.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"8126\">IT之家 12 月 28 日消息，据 OPPO 官方微博，OPPO 钱包优行卡 · 北京互通卡现已正式上线，<strong>免开卡费、无需充值</strong>，用户使用支付宝签约开通后，即可使用一张卡畅行全国公交地铁，并领取蚂蚁森林能量。</p><p data-vmark=\"5650\" style=\"text-al",
-   "publishedAt": "2026-12-28T06:49:04.000Z",
-   "score": 99
+   "title": "Major breach of Ansible's official registry",
+   "link": "https://lava.security/blog/ansible-galaxy-compromise",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 145 # Comments: 32",
+   "publishedAt": "2026-12-28T17:00:54.000Z",
+   "score": 93
   },
   {
-   "title": "微信小游戏《跳一跳》上线 9 周年，每天依然有超 150 万玩家",
-   "link": "https://www.ithome.com/1/048/446.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"8902\">IT之家 12 月 28 日消息，微信公开课官方今日披露，于 2017 年 12 月 28 日上线的微信小游戏《跳一跳》，直到今天<strong>每天依然有</strong><strong>超过 150 万玩家</strong>。</p><blockquote><p data-vmark=\"e71e\">当年为了抢占好",
-   "publishedAt": "2026-12-28T06:47:32.000Z",
-   "score": 99
+   "title": "Claymation with Three.js",
+   "link": "https://github.com/fournarin/claymation",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 270 # Comments: 64",
+   "publishedAt": "2026-12-28T16:52:49.000Z",
+   "score": 92
   },
   {
-   "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
-   "link": "https://www.ithome.com/1/048/431.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"91c6\">IT之家 12 月 28 日消息，针对社区曝光的 Claude Desktop 桌面客户端内置隐藏设备检测模块“Umber Finch”一事，Anthropic 旗下 Claude Code 团队工程师 Addy Osmani 于协调世界时（UTC）12 月 27 日 19 时 55 分（北京时间 12 月 28 日",
-   "publishedAt": "2026-12-28T06:39:58.000Z",
-   "score": 99
+   "title": "Geoffrey Hinton wants open weights banned",
+   "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban Comments URL: https://news.ycombinator.com/item?id=51090253 Points: 87 # Comments: 147",
+   "publishedAt": "2026-12-28T16:47:41.000Z",
+   "score": 92
   },
   {
-   "title": "魅族 AI 小方块开启预约，1 月 6 日发布",
-   "link": "https://www.ithome.com/1/048/428.htm",
+   "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
+   "link": "https://www.ithome.com/1/048/811.htm",
    "source": "IT之家",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"d52a\">IT之家 12 月 28 日消息，魅族 AI 小方块现已在京东开启预约，定价暂未公布，新机将于 1 月 6 日 14:30 发布。</p><p style=\"text-align: center;\" data-vmark=\"7abf\"><img src=\"https://img.ithome.com/newsuplo",
-   "publishedAt": "2026-12-28T06:36:33.000Z",
-   "score": 98
+   "summary": "<p data-vmark=\"0000\">IT之家 12 月 29 日消息，Epic 今日送出的游戏是《异形：隔离（Alien: Isolation）》，原价 198 元，游戏不支持中文，一旦领取永久入库，限时 24 小时。下一款免费游戏将于 12 月 30 日公布。</p><p data-vmark=\"0001\">领取链接：<a href=\"https:/",
+   "publishedAt": "2026-12-28T16:05:10.000Z",
+   "score": 90
   },
   {
-   "title": "AI 当阅卷老师：韩国首尔拟于 2030 年在全市学校普及 AI 主观题评阅系统",
-   "link": "https://www.ithome.com/1/048/427.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"1ab4\">IT之家 12 月 28 日消息，据韩联社于韩国时间 12 月 28 日报道，韩国首尔市教育厅于 12 月 28 日正式公布了《2027~2030 首尔教育中期发展规划》，<strong>计划到 2030 年在辖区内所有学校推广使用人工智能（AI）主观题与论述题评阅辅助系统“채움AI”（Chaeum AI）。</st",
-   "publishedAt": "2026-12-28T06:33:04.000Z",
-   "score": 98
+   "title": "How Hinge is courting an AI-wary Gen Z",
+   "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+   "source": "TechCrunch",
+   "category": "商业创投",
+   "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary G",
+   "publishedAt": "2026-12-28T19:08:14.000Z",
+   "score": 90
   },
   {
-   "title": "华为何刚回忆原生鸿蒙诞生重大转折：4.0 时期“脚踏两只船”留安卓退路，余承东临时官宣只做单框架促成团队破釜沉舟",
-   "link": "https://www.ithome.com/1/048/426.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"92e3\">IT之家 12 月 28 日消息，华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。他在节目中分享了华为鸿蒙 HarmonyOS 系统的诞生，以及未来的目标。</p><p data-vmark=\"1803\" style=\"text-align: center;\"><img src=\"h",
-   "publishedAt": "2026-12-28T06:32:39.000Z",
-   "score": 98
+   "title": "QBasically",
+   "link": "https://www.qbasically.com/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 110 # Comments: 46",
+   "publishedAt": "2026-12-28T15:40:59.000Z",
+   "score": 89
   },
   {
-   "title": "诺基亚经典机型“满血复活”：开发者成功为 Lumia 1520 恢复联通 / 电信双网 4G VoLTE 功能，可实现上网及通话",
-   "link": "https://www.ithome.com/1/048/425.htm",
+   "title": "索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布",
+   "link": "https://www.ithome.com/1/048/810.htm",
    "source": "IT之家",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"98ad\">IT之家 12 月 28 日消息，开发者 mdl0412 发文，宣布成功为搭载高通骁龙 800 处理器的诺基亚 Lumia 1520 手机（RM-937）恢复 4G VoLTE 功能，<strong>实现中国联通与中国电信双网 4G 上网、VoLTE 通话及短信收发</strong>。IT之家附项目地址（<a hre",
-   "publishedAt": "2026-12-28T06:32:21.000Z",
-   "score": 98
+   "summary": "<p data-vmark=\"9d27\">IT之家 12 月 28 日消息，SonyAlphaRumors 今日发布了索尼 A7S IV（A7S4）的实机泄露照片，这款新品将搭载索尼 FX5 同款传感器（有效像素数 1660 万像素），采用与 A7R VI（A7R6）相同的外观设计，并配备容量更大的 NP-SA100 电池。</p><p data-vmark",
+   "publishedAt": "2026-12-28T15:21:29.000Z",
+   "score": 88
   },
   {
-   "title": "华为 Mate 90 系列热销近 120 万台，年末购机鸿蒙积分至高抵 883 元",
-   "link": "https://www.ithome.com/1/048/422.htm",
+   "title": "固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre-IPO 轮融资",
+   "link": "https://www.ithome.com/1/048/809.htm",
    "source": "IT之家",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"29b8\">从开售 18 天累计激活约 52.8 万台，到 12 月中旬销量逼近 120 万台，华为 Mate 90 系列的热度延续到了年底。</p><p data-vmark=\"9aa7\">据IT之家<a href=\"https://www.ithome.com/1/038/092.htm\" target=\"_blank\">此",
-   "publishedAt": "2026-12-28T06:24:10.000Z",
-   "score": 98
+   "summary": "<p data-vmark=\"b9a0\">IT之家 12 月 28 日消息，北京卫蓝新能源科技股份有限公司 12 月 26 日宣布完成 Pre-IPO 轮融资，合计募集资金约 20 亿元，并已完成工商变更，注册资本增至 45176.0185 万元。</p><p data-vmark=\"5384\">据披露，本轮投资方覆盖国家级、省级产业引导基金及专业股权投资机",
+   "publishedAt": "2026-12-28T15:19:47.000Z",
+   "score": 88
   },
   {
-   "title": "鑫谷推出无极 M1000W 标准长 ATX 电源：铂金全模组，5 年质保",
-   "link": "https://www.ithome.com/1/048/421.htm",
+   "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+   "link": "https://www.ithome.com/1/048/808.htm",
    "source": "IT之家",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"ea9a\">IT之家 12 月 28 日消息，鑫谷 (Segotep) 近日上架了首款无极系列电源产品无极 M1000W。这一型号遵循标准 ATX 外形规格，采用全模组输出设计，<strong>获得 80 PLUS 铂金转换效率认证</strong>，享受 5 年质保。</p><p data-vmark=\"64e9\" style",
-   "publishedAt": "2026-12-28T06:22:02.000Z",
-   "score": 98
+   "summary": "<p data-vmark=\"7d7d\">IT之家 12 月 28 日消息，据美通社（PR Newswire）于美国东部时间 12 月 28 日发布的官方新闻稿，LG Innotek CEO 文赫洙（Moon Hyuksoo）当天宣布将参加 CES 2027 消费电子展，发布多款面向物理 AI（Physical AI）时代的机器人与自动驾驶创新解决方案。</",
+   "publishedAt": "2026-12-28T15:15:48.000Z",
+   "score": 87
   },
   {
-   "title": "QCY 推出 C50 Pro 蓝牙耳机：双磁镀钛动圈、至高 45 小时续航，239 元",
-   "link": "https://www.ithome.com/1/048/420.htm",
+   "title": "东风风行小菱智 / 菱智大 V 开启预售，权益后 7.99 万元起",
+   "link": "https://www.ithome.com/1/048/788.htm",
    "source": "IT之家",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"e4a5\">IT之家 12 月 28 日消息，QCY 现已在京东上架 C50 Pro 蓝牙耳机，该耳机主打双磁镀钛动圈、Hi-Res 金标认证，<strong>定价为 239 元</strong>。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/h6xneTw",
-   "publishedAt": "2026-12-28T06:19:08.000Z",
-   "score": 98
+   "summary": "<p data-vmark=\"6a12\">IT之家 12 月 28 日消息，东风风行小菱智、菱智大 V 今日正式开启预售，两款车分别面向宜商宜家出行与城市货运市场。</p><p data-vmark=\"0a81\">预售价格方面，小菱智 430km 标准型 5 座预售指导价 8.39 万元，权益后 7.99 万元；430km 舒适型 6 座预售指导价 8.89",
+   "publishedAt": "2026-12-28T14:57:26.000Z",
+   "score": 87
+  },
+  {
+   "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
+   "link": "https://www.ithome.com/1/048/787.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"6afc\">IT之家 12 月 28 日消息，腾讯混元今日公布了物理世界智能体研究成果 Hypa（Hunyuan Physical Agent），探索将通用 AI 智能体从数字世界拓展至物理世界的方法，并基于 Hy4 基座模型训练出了专门面向机器人操作的 Hy4-Hypa 模型。</p><p style=\"text-align:",
+   "publishedAt": "2026-12-28T14:47:01.000Z",
+   "score": 86
+  },
+  {
+   "title": "松典展出 14-100mm F2.8-4.5 M4/3 卡口大变焦镜头",
+   "link": "https://www.ithome.com/1/048/786.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"25bc\">IT之家 12 月 28 日消息，索达数码（松典母公司） 20 周年庆典暨松典相机新品推介今日举行。</p><p data-vmark=\"b28e\">据博主 @SteveN 分享，松典今日展出了 14-100mm F2.8-4.5 M4/3 卡口 7.1 倍光学变焦镜头（等效全画幅视角 28-200mm），工作人员称",
+   "publishedAt": "2026-12-28T14:38:07.000Z",
+   "score": 86
+  },
+  {
+   "title": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计与 Galaxy S27 系列一同发布",
+   "link": "https://www.ithome.com/1/048/785.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"29b9\">IT之家 12 月 28 日消息，据 SamMobile 今日报道，三星首款头戴式无线耳机 Galaxy Studio 外观图流出，型号为 SM-U700，<strong>提供米色与黑色两款配色</strong>；媒体预计其将于 2027 年初 Galaxy Unpacked 与 Galaxy S27 系列一同亮相。",
+   "publishedAt": "2026-12-28T14:36:46.000Z",
+   "score": 86
+  },
+  {
+   "title": "汽车代工，困在第一代",
+   "link": "https://www.huxiu.com/article/4917837.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业创投",
+   "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 小鹏汽车在欧洲找到第一家代工厂仅一年，就已经开始物色新的生产基地。 今年10月巴黎车展期间，小鹏汽车一位负责人说，公司在奥地利麦格纳格拉茨工厂的产能已经非常紧张，双方正在谈判扩产，小鹏也在寻找新的生产基地。 几天后，小鹏汽车副总裁郑叶青进一步说明，公司考虑通过新建工厂或利用现有工厂增加欧洲产能，新产线将",
+   "publishedAt": "2026-12-28T16:25:39.000Z",
+   "score": 86
+  },
+  {
+   "title": "倒反天罡，学生把老师逼到墙角",
+   "link": "https://www.huxiu.com/article/4917836.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业创投",
+   "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包，原文标题：《倒反天罡，学生把老师逼到墙角！》 讲台后面站的不是神，是一个上班的人。 三件和老师有关的极端事件，密集发生在同一个月内。 最近的一起，前两天，陕西某中学，一名高一英语女教师被多名男生围堵、推搡至墙角，有人挥着羽毛球拍触碰、拍打她的头部，一旁有人举着手机拍摄。 校方回应：已给学生批评教育，给",
+   "publishedAt": "2026-12-28T16:16:24.000Z",
+   "score": 86
+  },
+  {
+   "title": "休学创业的中学生和“睡大觉理论”下的中年人",
+   "link": "https://www.huxiu.com/article/4917835.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业创投",
+   "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：甄科学 最近有两件事，让我这个中年人的内心颇受震动。 第一，朋友让读高中的娃休学了，任其在家看想看的书，玩想玩的游戏，研究AI创业。 其实，早在今年4月份，就有报道称，北京中学14岁的初二学生拿了中关村龙虾大赛冠军，创办了OPC（一人公司）。此后陆续有中学生创办AI公司的报道。当时以为是噱头，事情发生在身边时，才震惊",
+   "publishedAt": "2026-12-28T16:09:36.000Z",
+   "score": 86
+  },
+  {
+   "title": "年底复盘，一定要问自己的20个问题",
+   "link": "https://www.huxiu.com/article/4917834.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业创投",
+   "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《年底复盘，一定要问自己的 20 个问题》 十二月走到尾声的时候，人总会莫名进入，一种很微妙的恍惚状态。 每天还是照常上班、生活，但只要一意识到，这一年只剩下几天了，心里就会突然空落落一下。 而当你试着，回忆过去这一年，往往又会发现，记忆糊成了一团。 好像每天都很忙，忙到",
+   "publishedAt": "2026-12-28T16:09:02.000Z",
+   "score": 86
+  },
+  {
+   "title": "特朗普稱美軍「精準攻擊」哈瓦那設施 古巴宣佈斷交",
+   "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "国际资讯",
+   "summary": "特朗普（川普）稱，美軍部隊在其指示下對古巴發動「精確打擊」，摧毀對方「數量相當龐大」的武器。",
+   "publishedAt": "2026-12-28T14:43:16.000Z",
+   "score": 86
+  },
+  {
+   "title": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
+   "link": "https://www.ithome.com/1/048/784.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"d563\">IT之家 12 月 28 日消息，PC DIY 硬件品牌 TCOMAS（钛钽）本月 21 日宣布将在 CES 2027 上展出多款新品，包括处理器 AIO 液冷散热器和全新的内存模组散热产品线。</p><p data-vmark=\"4ba6\" style=\"text-align: center;\"><img src=",
+   "publishedAt": "2026-12-28T14:30:50.000Z",
+   "score": 85
+  },
+  {
+   "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
+   "link": "https://www.ithome.com/1/048/782.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"3e60\">IT之家 12 月 28 日消息，据英国《金融时报》当地时间 12 月 28 日报道，多名 OpenAI 投资者表示，如果该公司希望明年以超过 1 万亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 6.69 万亿元人民币）</span>的估值成功上市，就必须削减成本，并",
+   "publishedAt": "2026-12-28T14:25:36.000Z",
+   "score": 85
+  },
+  {
+   "title": "中国造了全球一半的新船，希腊船东为何仍是运力第一？",
+   "link": "https://www.huxiu.com/article/4917833.html?f=rss",
+   "source": "虎嗅",
+   "category": "商业创投",
+   "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 2026年，中国各大造船厂的签约室里，最常出现的面孔来自希腊。 年初，希腊船王马里纳基斯旗下的Capital集团，在大连恒力重工一口气订下11艘超大型原油油轮（VLCC）。 6月，另一位希腊船王普罗科皮乌旗下的Dynacom，又在上海沪东中华签下12艘VLCC大单，合同总价近14.7亿美元。 到",
+   "publishedAt": "2026-12-28T16:05:56.000Z",
+   "score": 85
+  },
+  {
+   "title": "智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界 RX 是完全没问题的！",
+   "link": "https://www.ithome.com/1/048/781.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"56ec\">IT之家 12 月 28 日消息，2026 海口马拉松 12 月 27 日 7:30 在海口日月广场起跑，一辆担任计时任务的智界 RX 发令枪响后短时滞留在起跑路段中央，赛后相关画面在社交平台传播并引发关注。</p><p style=\"text-align: center;\" data-vmark=\"4b1d\"><i",
+   "publishedAt": "2026-12-28T14:12:48.000Z",
+   "score": 84
+  },
+  {
+   "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
+   "link": "https://www.ithome.com/1/048/780.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"33e3\">IT之家 12 月 28 日消息，英伟达正持续发力开放权重（open-weight）AI 模型领域，其预训练研究员乔治 · 格里戈列夫（George Grigorev）在 MTS Markets 当地时间 12 月 28 日发布于 X 平台的采访中透露，公司正在研发一款旗舰级大模型，预计将于明年晚些时候推出。</p>",
+   "publishedAt": "2026-12-28T14:07:19.000Z",
+   "score": 84
+  },
+  {
+   "title": "TCL 115C12M 上市：超大尺寸 SQD-Mini LED 电视，5184 万象分区 II，XDR6500，69999 元",
+   "link": "https://www.ithome.com/1/048/779.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"57ba\">IT之家 12 月 28 日消息，TCL 现已在电商平台销售超大尺寸 SQD-Mini LED 电视 115C12M。这一型号拥有 5,184 个第二代万象分区，XDR 亮度 6500nits，<strong>上市价 69999 元</strong>。</p><p data-vmark=\"9445\" style=\"t",
+   "publishedAt": "2026-12-28T14:00:53.000Z",
+   "score": 84
+  },
+  {
+   "title": "月之暗面 Kimi K3.2 Flash 模型 API 上线，支持 5 档推理强度",
+   "link": "https://www.ithome.com/1/048/778.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"a976\">IT之家 12 月 28 日消息，12 月 22 日，月之暗面推出首个 Flash 模型 Kimi 3.2 Flash。</p><p data-vmark=\"ec2d\">月之暗面今日宣布，Kimi K3.2 Flash 模型 API 正式上线 Kimi 开放平台，<strong>支持 5 档推理强度</strong>",
+   "publishedAt": "2026-12-28T13:56:39.000Z",
+   "score": 84
+  },
+  {
+   "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+   "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, ",
+   "publishedAt": "2026-12-28T17:16:06.000Z",
+   "score": 84
+  },
+  {
+   "title": "DRAM 直接堆叠在 GPU 上，消息称 SK 海力士明年拟推出 sHBM 样品",
+   "link": "https://www.ithome.com/1/048/777.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"449c\">IT之家 12 月 28 日消息，据韩国经济新闻今日报道，在存储半导体行业的领先地位之争中，焦点正从高带宽内存（HBM）转向“3D 堆叠 DRAM”。继三星电子和美光科技之后，SK 海力士也加入了该技术的研发竞争。这项技术的核心在于<strong>将 DRAM 直接堆叠在 GPU 之上</strong>。</p><p",
+   "publishedAt": "2026-12-28T13:49:33.000Z",
+   "score": 83
+  },
+  {
+   "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
+   "link": "https://www.ithome.com/1/048/776.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"1ca5\">IT之家 12 月 28 日消息，HarmonyOS 开发者今日宣布，为帮助开发者更清晰地理解应用审核指南、规则理念及相关要求，提升应用上架效率，华为应用市场正式面向开发者推出“预约 1v1 专家沟通服务”。</p><p data-vmark=\"0a81\">IT之家从官方介绍获悉，若开发者需探讨审核指南 / 规则理念",
+   "publishedAt": "2026-12-28T13:49:19.000Z",
+   "score": 83
+  },
+  {
+   "title": "TCL SQD-Mini LED 电视 115X11M 上线：20736 万象分区 II，XDR10000",
+   "link": "https://www.ithome.com/1/048/775.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"d38d\">IT之家 12 月 28 日消息，TCL 现已在电商平台上架新一代 SQD-Mini LED 电视“机皇”115X11M。这一型号<strong>拥有 20,736 个第二代万象分区</strong>，<strong>XDR 亮度达 10000nit</strong>，预计将在明日正式发布。</p><p data-v",
+   "publishedAt": "2026-12-28T13:42:36.000Z",
+   "score": 83
+  },
+  {
+   "title": "Aptera 三轮太阳能电动车实测：树荫下发电功率直接腰斩",
+   "link": "https://www.ithome.com/1/048/774.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"d46d\">IT之家 12 月 28 日消息，据外媒 InsideEVs 于美国东部时间 12 月 28 日报道，Top Gear Tech 主持人杰克 · 斯卡利特（Jack Scarlett）近日驾驶 Aptera 三轮太阳能电动车前往南加州沙漠进行了过夜露营实测，展示了这款车在真实道路场景下的太阳能自充电潜力。</p><p",
+   "publishedAt": "2026-12-28T13:39:31.000Z",
+   "score": 83
+  },
+  {
+   "title": "摩尔线程拟发布 MTT S6000 等多款新品，应用于 AI 大模型训练、推理等",
+   "link": "https://www.ithome.com/1/048/773.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"79cc\">IT之家 12 月 28 日消息，摩尔线程今晚公告称，拟在 2026 摩尔线程 MUSA 开发者大会（12 月 29 日至 30 日在北京中关村国际创新中心举行）发布应用于 AI 大模型训练、推理等场景的新产品。</p><p data-vmark=\"88d9\">IT之家附新产品基本情况及进展：</p><h3 data",
+   "publishedAt": "2026-12-28T13:35:38.000Z",
+   "score": 83
+  },
+  {
+   "title": "三星首款耳挂式无线入耳耳机 Galaxy Buds Active 外观曝光",
+   "link": "https://www.ithome.com/1/048/772.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"9ca3\">IT之家 12 月 28 日消息，据 SamMobile 今日报道，三星未发布的 Galaxy Buds Active 无线耳机外观图流出；该产品型号为 SM-R545，采用耳挂式入耳设计，提供米色与黑色两款配色。</p><p data-vmark=\"1852\" style=\"text-align: center;\"",
+   "publishedAt": "2026-12-28T13:31:02.000Z",
+   "score": 83
+  },
+  {
+   "title": "OpenSSH 10.7",
+   "link": "https://www.openssh.org/releasenotes.html",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 392 # Comments: 94",
+   "publishedAt": "2026-12-28T13:41:43.000Z",
+   "score": 83
+  },
+  {
+   "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+   "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 23 # Comments: 0",
+   "publishedAt": "2026-12-28T13:38:58.000Z",
+   "score": 83
+  },
+  {
+   "title": "渣打银行亚洲多地网银再度服务中断，官方称“与安全事件无关”",
+   "link": "https://www.ithome.com/1/048/771.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"e8c5\">IT之家 12 月 28 日消息，据彭博社当地时间 12 月 28 日报道，渣打银行（Standard Chartered Plc）在新加坡、中国香港和马来西亚的网上银行服务于当地时间周一出现中断，这家银行近期正持续应对数字服务故障问题。</p><p style=\"text-align: center;\" data-",
+   "publishedAt": "2026-12-28T13:18:43.000Z",
+   "score": 82
+  },
+  {
+   "title": "一汽解放首台固态储氢重卡试制下线：系统储氢量达 43kg，计划 2027 年投入示范运营",
+   "link": "https://www.ithome.com/1/048/770.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"1d52\">IT之家 12 月 28 日消息，一汽解放今日宣布，近日，一汽解放首台固态储氢燃料电池商用车样车完成试制下线，标志着企业在多元储氢技术路线上取得关键突破。</p><p style=\"text-align: center;\" data-vmark=\"4765\"><img src=\"https://img.ithome.",
+   "publishedAt": "2026-12-28T13:17:53.000Z",
+   "score": 82
+  },
+  {
+   "title": "Why zombie-ant corpses linger longer",
+   "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+   "publishedAt": "2026-12-28T17:05:07.000Z",
+   "score": 82
+  },
+  {
+   "title": "我国《汽车行业“十五五”技术标准体系建设方案》发布，计划制修订标准项目超 1000 项",
+   "link": "https://www.ithome.com/1/048/769.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p style=\"text-align: left;\" data-vmark=\"f682\">IT之家 12 月 28 日消息，工信部官网今日发布消息称，近日，我部组织全国汽车标准化技术委员会编制印发《汽车行业“十五五”技术标准体系建设方案》（以下简称《建设方案》），系统部署“十五五”时期汽车标准化重点任务，为未来一段时期内汽车标准化工作开展提供总体参考与行",
+   "publishedAt": "2026-12-28T13:04:58.000Z",
+   "score": 81
+  },
+  {
+   "title": "腾讯《王者荣耀》官宣适配苹果 iPhone Duo 手机，S46 新赛季无法支持 iOS 14 及以下系统",
+   "link": "https://www.ithome.com/1/048/768.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"2376\">IT之家 12 月 28 日消息，腾讯手游《王者荣耀》今日发布 12 月 29 日正式服 S46 赛季「八方大吉」版本更新公告。</p><p data-vmark=\"ab27\" style=\"text-align: center;\"><img src=\"https://img.ithome.com/newsuploa",
+   "publishedAt": "2026-12-28T12:55:49.000Z",
+   "score": 81
+  },
+  {
+   "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefiel",
+   "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "category": "商业创投",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield",
+   "publishedAt": "2026-12-28T16:00:00.000Z",
+   "score": 81
+  },
+  {
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 198 # Comments: 27",
+   "publishedAt": "2026-12-28T13:07:00.000Z",
+   "score": 81
+  },
+  {
+   "title": "OpenSSH 10.7 释出",
+   "link": "https://www.solidot.org/story?sid=86280",
+   "source": "Solidot",
+   "category": "科技数码",
+   "summary": "OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384，并",
+   "publishedAt": "2026-12-28T15:54:00.000Z",
+   "score": 80
+  },
+  {
+   "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+   "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer ",
+   "publishedAt": "2026-12-28T15:46:39.000Z",
+   "score": 80
+  },
+  {
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 132 # Comments: 35",
+   "publishedAt": "2026-12-28T12:43:26.000Z",
+   "score": 80
+  },
+  {
+   "title": "SomebodyGPT – Humans Replace AI",
+   "link": "https://somebodygpt.com/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 343 # Comments: 158",
+   "publishedAt": "2026-12-28T12:39:41.000Z",
+   "score": 80
+  },
+  {
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1257 # Comments: 418",
+   "publishedAt": "2026-12-28T12:36:17.000Z",
+   "score": 80
+  },
+  {
+   "title": "科学家识别蜜蜂食物中缺少的营养",
+   "link": "https://www.solidot.org/story?sid=86279",
+   "source": "Solidot",
+   "category": "科技数码",
+   "summary": "气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。在这些营养素中，被称为甾醇（sterols）的脂类化合物蜜蜂无法自身合成，必须从食物中获取。当天然花粉匮乏时，养蜂人会提供人工食物，但这些人工食物缺乏蜜蜂所需的特定甾醇组合。研究团队通过基因",
+   "publishedAt": "2026-12-28T15:26:19.000Z",
+   "score": 79
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Tr",
+   "publishedAt": "2026-12-28T15:13:10.000Z",
+   "score": 79
+  },
+  {
+   "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+   "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "category": "商业创投",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 ",
+   "publishedAt": "2026-12-28T15:00:00.000Z",
+   "score": 78
+  },
+  {
+   "title": "Big scientific publisher down for five days due to cybersecurity incident",
+   "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+   "publishedAt": "2026-12-28T15:13:05.000Z",
+   "score": 77
+  },
+  {
+   "title": "Energy storage had a big 2026. Its future looks even brighter.",
+   "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+   "source": "TechCrunch",
+   "category": "商业创投",
+   "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+   "publishedAt": "2026-12-28T14:04:00.000Z",
+   "score": 76
+  },
+  {
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 321 # Comments: 95",
+   "publishedAt": "2026-12-28T11:09:37.000Z",
+   "score": 76
+  },
+  {
+   "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+   "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a sm",
+   "publishedAt": "2026-12-28T14:00:00.000Z",
+   "score": 75
+  },
+  {
+   "title": "Exploring CPU Caches",
+   "link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://david.alvarezrosa.com/posts/exploring-cpu-caches/ Comments URL: https://news.ycombinator.com/item?id=51085152 Points: 61 # Comments: 11",
+   "publishedAt": "2026-12-28T10:30:31.000Z",
+   "score": 75
+  },
+  {
+   "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
+   "link": "https://www.solidot.org/story?sid=86278",
+   "source": "Solidot",
+   "category": "科技数码",
+   "summary": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。开发者还将两个源文件称为是 VibePhotosUtilities.cpp 和 ",
+   "publishedAt": "2026-12-28T13:18:23.000Z",
+   "score": 74
+  },
+  {
+   "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+   "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+   "publishedAt": "2026-12-28T14:00:34.000Z",
+   "score": 74
+  },
+  {
+   "title": "2999 → 2238 元：苹果 Apple Watch S12 手表京东自营年末直降",
+   "link": "https://www.ithome.com/1/048/617.htm",
+   "source": "IT之家",
+   "category": "科技数码",
+   "summary": "<p data-vmark=\"2ea8\">苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 42mm 定价 2999 元，46mm 定价 3399 元。</p><p data-vmark=\"4056\">今日京东自营国补后低至：</p><dir><a contenteditable=\"false\" href=\"",
+   "publishedAt": "2026-12-28T09:38:44.000Z",
+   "score": 73
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed ri",
+   "publishedAt": "2026-12-28T13:00:00.000Z",
+   "score": 73
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are",
+   "publishedAt": "2026-12-28T12:30:00.000Z",
+   "score": 72
+  },
+  {
+   "title": "NetHack 5.0.1",
+   "link": "https://www.nethack.org/common/index.html",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://www.nethack.org/common/index.html Comments URL: https://news.ycombinator.com/item?id=51084462 Points: 181 # Comments: 57",
+   "publishedAt": "2026-12-28T09:21:31.000Z",
+   "score": 72
+  },
+  {
+   "title": "The Pixel Tag is almost the best Android tracker around",
+   "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over ",
+   "publishedAt": "2026-12-28T12:00:00.000Z",
+   "score": 71
+  },
+  {
+   "title": "The AI race to where?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "source": "The Verge",
+   "category": "科技数码",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everyth",
+   "publishedAt": "2026-12-28T12:00:00.000Z",
+   "score": 71
+  },
+  {
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "publishedAt": "2026-12-28T13:00:38.000Z",
+   "score": 71
+  },
+  {
+   "title": "派评 | 近期值得关注的 App",
+   "link": "https://sspai.com/post/121804",
+   "source": "少数派",
+   "category": "科技数码",
+   "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/121804\" target=\"_blank\">查看全文</a>",
+   "publishedAt": "2026-12-28T10:03:12.000Z",
+   "score": 70
+  },
+  {
+   "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+   "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "国际资讯",
+   "summary": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
+   "publishedAt": "2026-12-28T08:43:50.000Z",
+   "score": 70
+  },
+  {
+   "title": "可捏可擠又搶手：軟膠玩具為何成為2026年熱潮？",
+   "link": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "国际资讯",
+   "summary": "「捏捏樂」軟膠玩具成為今年最熱門的玩具潮流之一，熱潮最初由兒童帶起，如今連成年人也紛紛加入。",
+   "publishedAt": "2026-12-28T08:28:49.000Z",
+   "score": 70
+  },
+  {
+   "title": "Joining Thinking Machines",
+   "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://www.andyrdt.com/posts/joining-thinking-machines Comments URL: https://news.ycombinator.com/item?id=51084032 Points: 166 # Comments: 60",
+   "publishedAt": "2026-12-28T08:42:48.000Z",
+   "score": 70
+  },
+  {
+   "title": "Playing chess with Astra and Fable",
+   "link": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "Article URL: https://alexandershov.github.io/playing-chess-with-astra-and-fable/ Comments URL: https://news.ycombinator.com/item?id=51083908 Points: 134 # Comments: 74",
+   "publishedAt": "2026-12-28T08:31:20.000Z",
+   "score": 70
+  },
+  {
+   "title": "TV Technica: Our picks for best 2026 shows",
+   "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+   "publishedAt": "2026-12-28T12:00:05.000Z",
+   "score": 69
+  },
+  {
+   "title": "US launches airstrikes on Cuba",
+   "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "source": "Hacker News",
+   "category": "开发者",
+   "summary": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us",
+   "publishedAt": "2026-12-28T07:39:31.000Z",
+   "score": 68
+  },
+  {
+   "title": "人工钻石颠覆全球钻石行业",
+   "link": "https://www.solidot.org/story?sid=86276",
+   "source": "Solidot",
+   "category": "科技数码",
+   "summary": "中国的人工培育钻石正在颠覆全球钻石行业。行业分析师 Paul Zimnisky 称，人工钻石价格比天然钻石便宜 90% -95%，而 10 年前仅便宜 10%。中国的人工培育钻石毛坯产能已占到全球总产能的约 63%。矿业巨头 Anglo American 正寻求出售旗下有 138 年历史的钻石生产商 De Beers——该公司通过营销让钻石成为永恒爱情和奢华",
+   "publishedAt": "2026-12-28T10:37:37.000Z",
+   "score": 67
+  },
+  {
+   "title": "巴黎如何减少汽车使用量",
+   "link": "https://www.solidot.org/story?sid=86275",
+   "source": "Solidot",
+   "category": "科技数码",
+   "summary": "法国巴黎如今是一座自行车城市。2014 年巴黎有 430 英里的自行车道，很多是与汽车共享车道。今天这一数字增至 930 英里，至少 450 英里有物理隔离设施。巴黎将 200 多条街改为步行街，计划再增加 500 条街。它还取消了逾 7 万个汽车停车位，新增了 18 万个自行车停车位。推动这一转变的一个关键人物是 15 分钟城市理念的提出者 Carlos ",
+   "publishedAt": "2026-12-28T09:34:48.000Z",
+   "score": 65
   },
   {
    "title": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加",
@@ -185,205 +743,25 @@
    "category": "国际资讯",
    "summary": "過去 48 小時內，該地區至少有 12 人喪生；專家將降雨量增加歸因於厄爾尼諾現象。",
    "publishedAt": "2026-12-28T06:19:55.000Z",
-   "score": 98
+   "score": 65
   },
   {
-   "title": "理想智驾“掌舵人”郎咸朋加盟新石器，出任技术合伙人",
-   "link": "https://www.ithome.com/1/048/419.htm",
-   "source": "IT之家",
+   "title": "自然网站因网络攻击下线四天",
+   "link": "https://www.solidot.org/story?sid=86274",
+   "source": "Solidot",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"c2b4\">IT之家 12 月 28 日消息，新石器今日宣布，<strong>郎咸朋博士加入公司</strong>，<strong>出任技术合伙人</strong>。他将全面负责公司技术战略和研发体系，统筹技术团队建设，推动无人驾驶技术在物流领域的规模化落地。</p><p data-vmark=\"9860\">IT之家从新石器无人",
-   "publishedAt": "2026-12-28T06:16:57.000Z",
-   "score": 97
+   "summary": "全球第二大科研出版商施普林格·自然（Springer Nature）因重大网络攻击，已将其多个出版系统下线，科学期刊、研究论文的访问以及手稿提交服务中断。施普林格·自然 12 月 28 日发布声明称，目前还无法明确所有服务何时能够恢复，包括托管在数据中心和云端的服务仍将不可用。中断始于 12 月 24 日，此次故障影响了包括《自然》（Nature）、Spri",
+   "publishedAt": "2026-12-28T07:53:26.000Z",
+   "score": 62
   },
   {
-   "title": "追觅京东联合狂促 1 月大加码：追觅 A30 洗地机 1299 → 599 元直降",
-   "link": "https://www.ithome.com/1/048/418.htm",
-   "source": "IT之家",
+   "title": "教育的新目标，绝不是换套题来做",
+   "link": "https://sspai.com/post/121710",
+   "source": "少数派",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"521b\" style=\"text-align: left;\">追觅感恩回馈现已开启，京东全系爆品低至 6.66 折，支持至高 3 年保修 + PLUS 180 天只换不修：<a href=\"https://u.jd.com/hGxYlrI\" target=\"_blank\" data-wapurl=\"https://u.jd.c",
-   "publishedAt": "2026-12-28T06:12:03.000Z",
-   "score": 97
-  },
-  {
-   "title": "1499 元：华硕 MQ14FCKV 便携显示器开启预约，14 英寸 WUXGA OLED 面板",
-   "link": "https://www.ithome.com/1/048/417.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"272d\">IT之家 12 月 28 日消息，华硕 MQ14FCKV 便携显示器现已在京东开启预约，<strong>新品定价 1499 元</strong>，采用 14 英寸 OLED 面板。</p><p data-vmark=\"bb6e\" style=\"text-align: center;\"><img src=\"https:",
-   "publishedAt": "2026-12-28T06:10:35.000Z",
-   "score": 97
-  },
-  {
-   "title": "TCL 明日发布全球最大 SQD 电视，有望带来 115\" 款 C12M",
-   "link": "https://www.ithome.com/1/048/416.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"4176\">IT之家 12 月 28 日消息，TCL 现已宣布将于明日 14:30 举行 2027 TCL SQD-Mini LED 电视冬季新品发布会，号称“全球最大 SQD 电视来了”。</p><p data-vmark=\"e185\" style=\"text-align: center;\"><img src=\"https:/",
-   "publishedAt": "2026-12-28T06:05:52.000Z",
-   "score": 97
-  },
-  {
-   "title": "2026 支付宝「年度账单」发布，看看你花了多少钱？",
-   "link": "https://www.ithome.com/1/048/414.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"053a\">IT之家 12 月 28 日消息，支付宝现已正式上线 2026 年度账单，用户只需打开支付宝 App，在首页搜索“年度总结”，点击“开启生活漫游”，即可查看自己的专属年度账单。</p><p data-vmark=\"d04b\" style=\"text-align: center;\"><img src=\"https://",
-   "publishedAt": "2026-12-28T05:51:26.000Z",
-   "score": 96
-  },
-  {
-   "title": "中国 300 辆无人矿车零下 30 度工作，《流浪地球》又一幻想被超越",
-   "link": "https://www.ithome.com/1/048/411.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"3026\">IT之家 12 月 28 日消息，在国产科幻大片《流浪地球》中，大型工程车辆在冰天雪地中来往的场景，如今已在现实中实现，并且不再需要驾驶员。据央视新闻今日报道，12 月的内蒙古呼伦贝尔，零下 30 多摄氏度的严寒中，<strong>露天矿 300 辆无人矿卡正在来回穿梭</strong>。</p><p data-vm",
-   "publishedAt": "2026-12-28T05:47:08.000Z",
-   "score": 96
-  },
-  {
-   "title": "AYANEO Pocket PLAY 游戏手机即将众筹，处理器从天玑 9300 调整为 MT8893",
-   "link": "https://www.ithome.com/1/048/410.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"143c\">IT之家 12 月 28 日消息，掌机制造商 AYANEO 在本月 26 日的产品分享会上宣布，其游戏智能手机 <strong>Pocket PLAY 将于 2027 年 1 月在 Kickstarter 平台开启众筹</strong>。</p><p data-vmark=\"c112\">IT之家注意到，Pocket ",
-   "publishedAt": "2026-12-28T05:44:54.000Z",
-   "score": 96
-  },
-  {
-   "title": "深圳 100 跑山赛女子冠军因携带的“充电宝未配充电线”被取消成绩，组委会回应称其装备“不符合竞赛规程”",
-   "link": "https://www.ithome.com/1/048/409.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"771b\">IT之家 12 月 28 日消息，据第一财经报道，近日深圳 100 跑山赛女子组第一名陈霖因被认定“携带的充电宝未配备充电线”，导致被取消成绩，引发社会广泛关注。</p><p data-vmark=\"ec58\">IT之家注意到，陈霖于 12 月 27 日（昨日）通过个人社交媒体发布视频，明确表示不接受本次取消成绩的判",
-   "publishedAt": "2026-12-28T05:40:01.000Z",
-   "score": 95
-  },
-  {
-   "title": "荣耀阔折叠手机电池入网：额定值 6940mAh，消息称新机发布档期为 2-3 月",
-   "link": "https://www.ithome.com/1/048/404.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"39aa\">IT之家 12 月 28 日消息，博主 @数码闲聊站 今日发文称，荣耀阔折叠手机的电池已经入网，<strong>额定值 4790+2150=6940mAh</strong>，典型值超 7000mAh。</p><p data-vmark=\"0c9d\" style=\"text-align: center;\"><img s",
-   "publishedAt": "2026-12-28T05:06:19.000Z",
-   "score": 94
-  },
-  {
-   "title": "“把才华埋葬在昨天”的 DeepSeek 研究员刘胜与再发声：AI 明年底强大到难以想象，我还不能“大睡”，今年来了很多华为卡",
-   "link": "https://www.ithome.com/1/048/403.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"a4ad\">IT之家 12 月 28 日消息，DeepSeek 算子方面的研究员刘胜与在 9 月 14 日发文 《<a target=\"_blank\" href=\"https://www.ithome.com/1/002/864.htm\">我不得不把才华埋葬在昨天</a>》，引发网络热议，微信公众号获得 10 万 + 的阅读量，",
-   "publishedAt": "2026-12-28T05:05:12.000Z",
-   "score": 94
-  },
-  {
-   "title": "营销没有新故事",
-   "link": "https://www.huxiu.com/article/4917628.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 空手 ，作者：空手 2026年12月24日，也就是4天前，拉面说清空了天猫旗舰店，店内已无商品可买。又一个曾经盛极一时最终走向折戟沉沙的新消费网红品牌。不由得让人想起2026年5月破产的自嗨锅，2026年2月破产的肉班长。 列夫·托尔斯泰在《安娜·卡列尼娜》开篇写过一句经典开头：幸福的家庭都是相似的，不幸的家庭各有各的不幸。而回看上述品",
-   "publishedAt": "2026-12-28T06:53:32.000Z",
-   "score": 94
-  },
-  {
-   "title": "张雪机车夺冠背后：AI提效的账，不能只算时间",
-   "link": "https://www.huxiu.com/article/4917625.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 2025年，张雪机车卖了约2.5万台，亏损2278万元，研发投入6958万元，还拿到900余万元税收支持；2026年夺冠、第10万台整车下线、估值约60亿元，同年召回286辆、部分车型停产、新工厂开工。气门弹簧迭代十几个版本，项目负责人曾智勇算过一笔账：“200小时的全面测试，汽油成本高达六七万元",
-   "publishedAt": "2026-12-28T06:40:09.000Z",
-   "score": 94
-  },
-  {
-   "title": "地产行业大分化，城投化债倒计时，2026年“拆雷”成效如何？",
-   "link": "https://www.huxiu.com/article/4917618.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 底线思维 ，作者：鹿鸣 临近年底，事关“钱袋子”的消息不断传出。全国金融系统工作会议12月11日在京召开，中共中央政治局委员、中央金融委员会办公室主任何立峰出席会议并讲话。他强调，“清醒认识明年金融工作形势，统筹推进防风险、强监管工作，不断强化对经济高质量发展的金融支持并实现金融自身高质量发展。” 上述讲话精神概括起来就一个关键词：防风",
-   "publishedAt": "2026-12-28T06:32:33.000Z",
-   "score": 93
-  },
-  {
-   "title": "靠一部出口管制法，美国拼得出“AI北约”吗？",
-   "link": "https://www.huxiu.com/article/4917617.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 底线思维 ，作者：戴丽婷 就在中美刚刚商定将双边经贸休战延长半年后不久，美东时间12月24日，美国总统特朗普却在电话采访中表态，国会通过的《2026年出口管制现代化法案》（S.6088）虽“会引发许多问题”，但他“不会否决”，将在法案送达后尽快签署。 此前在12月22日冬至，中国半导体行业协会已发表声明，指出该案在施压中国产业的同时，“",
-   "publishedAt": "2026-12-28T06:27:43.000Z",
-   "score": 93
-  },
-  {
-   "title": "大起大落，嘉美包装跟追觅俞浩之间的拉扯震荡波",
-   "link": "https://www.huxiu.com/article/4917616.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 正经社 ，作者：智者正叔，原文标题：《大起大落！嘉美包装跟追觅俞浩之间的拉扯震荡波》 12月28日开盘后，嘉美包装的股价直奔跌停。在此之前3个交易日，其刚刚收获了2个连续涨停，加一个6.29%的大涨。 事实上，自从被绑上俞浩追觅战车后，这家长期以来看上去平淡无奇的上市公司，就跑起了过山车行情。 故事的起点在2025年底，12月16日，俞",
-   "publishedAt": "2026-12-28T06:27:27.000Z",
-   "score": 93
-  },
-  {
-   "title": "2027年，或成AI试图接管人类元年？",
-   "link": "https://www.huxiu.com/article/4917615.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 正经社 ，作者：智者正叔 AI会不会、何时会，全面超越人类，甚至脱离人类掌控？ 这个原本属于科幻范畴的议题，正被科技圈以越来越明确的时间表摆上台面。马斯克、辛顿等人近期的言论，延续了冯骥、比尔·盖茨此前的同类焦虑。 一大批重量级人士，不约而同地把时间指针指向了2027年。 12月25日，马斯克在社交平台X上公开表态：“到2027年，数字",
-   "publishedAt": "2026-12-28T06:25:05.000Z",
-   "score": 93
-  },
-  {
-   "title": "韩文菜单、日本车、中文热，在越南我看到东亚三国的另一种竞合",
-   "link": "https://www.huxiu.com/article/4917611.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 底线思维 ，作者：安霁一 编者按：12月初，作者前往越南旅行，从河内一路南下，途经岘港、芽庄、大叻、美奈，最后抵达胡志明市，用时16日。本文为越南观察第二篇。 安霁一 时政观察员 从大叻到美奈的包车司机Hung是个话痨，从沿途的咖啡树到越南的社会现象，什么都爱扯两句。而我们一行五人，又都有不忍心让话掉地上的社交美德，于是通过手机翻译Ap",
-   "publishedAt": "2026-12-28T06:21:48.000Z",
-   "score": 93
-  },
-  {
-   "title": "孟加拉20架歼-10C落地，南亚“歼-10C弧”逐渐成形",
-   "link": "https://www.huxiu.com/article/4917609.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 底线思维 ，作者：晨枫 一直传说的孟加拉歼-10C落地了。 12月24日，孟加拉国空军与中航技正式签约，订购20架歼-10C，孟加拉媒体估计价值达到23亿美元，包括基本武器、备件、训练、后勤支持和设施建设。至此，孟加拉成为巴基斯坦、乌兹别克斯坦之后第三个歼-10C的外销用户。 歼-10在中国航空科技史上具有里程碑意义。它是中国第一款自主",
-   "publishedAt": "2026-12-28T06:17:58.000Z",
-   "score": 93
-  },
-  {
-   "title": "Do we need a cloud for small software?",
-   "link": "https://www.ycombinator.com/rfs#a-cloud-for-small-software",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://www.ycombinator.com/rfs#a-cloud-for-small-software Comments URL: https://news.ycombinator.com/item?id=51082059 Points: 11 # Comments: 3",
-   "publishedAt": "2026-12-28T04:52:40.000Z",
-   "score": 93
-  },
-  {
-   "title": "英特尔酷睿 Ultra 9 4970K BFC 处理器现身零售商，售价 558 英镑",
-   "link": "https://www.ithome.com/1/048/401.htm",
-   "source": "IT之家",
-   "category": "科技数码",
-   "summary": "<p data-vmark=\"4552\">IT之家 12 月 28 日消息，据 X 平台消息人士 @momomo_us 今日发现，英国零售商 LambdaTek 已上架英特尔酷睿 Ultra 9 4970K BFC 和酷睿 Ultra 7 4870K BFC 两款处理器。</p><p data-vmark=\"8aa7\">根据该消息人士分享的截图，<stron",
-   "publishedAt": "2026-12-28T04:34:26.000Z",
-   "score": 92
-  },
-  {
-   "title": "AI十倍加速：复盘2000年美国电信，这场游戏走到哪了？",
-   "link": "https://www.huxiu.com/article/4917606.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 时间支点 ，作者：林衡 硅谷投资人Elad Gil在《AI 10X Acceleration in 2027》中判断，2027年AI还可能十倍加速。 非营利机构METR估计，近一年，Anthropic的模型能力提升速度约为过去的2倍。 Anthropic的安全研究员Tao Lin在11月15日的一次采访中预测，2027年底，AI就能在几",
-   "publishedAt": "2026-12-28T06:06:14.000Z",
-   "score": 92
-  },
-  {
-   "title": "太盟的“入籍”考试",
-   "link": "https://www.huxiu.com/article/4917588.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 观点 ，作者：观点新媒体，原文标题：《风过群山 | 太盟的“入籍”考试》，题图来自：视觉中国 2026年，太盟在中国最想要的，不是一家公司，是一个身份。 过去一段时间，太盟接手万达商管部分股权、在不动产困境资产中频繁出手、与地方国资平台组建联合基金……每一步都踩在中国经济结构调整的关键点上。 这条战略主线很清晰，太盟不再满足于做“聪明的",
-   "publishedAt": "2026-12-28T06:00:59.000Z",
-   "score": 92
+   "summary": "去感受另一种教育，去成就另一种人。<a href=\"https://sspai.com/post/121710\" target=\"_blank\">查看全文</a>",
+   "publishedAt": "2026-12-28T06:14:15.000Z",
+   "score": 62
   },
   {
    "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
@@ -392,187 +770,43 @@
    "category": "国际资讯",
    "summary": "這家公司因涉嫌走私晶片，以及一名前高層與黃仁勳的婚外情而受到審查。",
    "publishedAt": "2026-12-28T04:43:25.000Z",
-   "score": 92
+   "score": 62
   },
   {
-   "title": "FM Radio Cartridge for Game Boy",
-   "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html Comments URL: https://news.ycombinator.com/item?id=51081936 Points: 29 # Comments: 0",
-   "publishedAt": "2026-12-28T04:39:26.000Z",
-   "score": 92
-  },
-  {
-   "title": "终结 22 年历史：本田 12 月 31 日正式退出韩国汽车市场，今年一季度销量仅 211 台",
-   "link": "https://www.ithome.com/1/048/400.htm",
-   "source": "IT之家",
+   "title": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
+   "link": "https://www.solidot.org/story?sid=86273",
+   "source": "Solidot",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"a70d\">IT之家 12 月 28 日消息，据《韩国经济》报道，本田将于 12 月 31 日正式终止在韩国的汽车销售业务，为长达 22 年的四轮车销售历史画上句号。</p><p data-vmark=\"2c9a\">在韩国官网，本田也放出告别海报，其中展示雅阁与 CR-V 并肩远去，并配文“感谢我们一起走过的每一条路”，和韩国消",
-   "publishedAt": "2026-12-28T04:17:55.000Z",
-   "score": 91
+   "summary": "科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。通过抑制 Ant2 蛋白，研究人员干预了 T 细胞的能量代谢途径，迫使其采取另一种代谢策略。经过改造的免疫 T",
+   "publishedAt": "2026-12-28T07:39:54.000Z",
+   "score": 61
   },
   {
-   "title": "麻雀虽小五脏俱全：消息称联想 moto razr X 手机折叠态也支持微信平板登录",
-   "link": "https://www.ithome.com/1/048/399.htm",
-   "source": "IT之家",
+   "title": "日本丙午年迷信如何在几十年后产生影响",
+   "link": "https://www.solidot.org/story?sid=86272",
+   "source": "Solidot",
    "category": "科技数码",
-   "summary": "<p data-vmark=\"8981\">IT之家 12 月 28 日消息，摩托罗拉首款阔折叠手机 —— moto razr X 已官宣将于 1 月 7 日开售。官方放出的预告称，这款新机将拥有“能一手把握的‘阔’”。</p><p style=\"text-align: center;\" data-vmark=\"7127\"><img src=\"https://",
-   "publishedAt": "2026-12-28T04:17:47.000Z",
-   "score": 91
-  },
-  {
-   "title": "人形机器人前三季出货3.8万台，先上岗的不是工厂",
-   "link": "https://www.huxiu.com/article/4917602.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 知形局 ，作者：武占国 9月24日，珠海横琴长隆飞船乐园，300多台智元机器人“上岗”。园区设了100多个交互体验点，机器人做导览、表演、科普问答、零售和酒店接待；同一天，智元第2万台人形机器人下线，交付给长隆。 这不是工厂流水线的画面，却是2026年人形机器人最真实的一批“工位”。 Counterpoint Research的数据显示",
-   "publishedAt": "2026-12-28T05:53:56.000Z",
-   "score": 91
-  },
-  {
-   "title": "女儿亏31亿，父亲接手自救，要做“服装界胖东来”",
-   "link": "https://www.huxiu.com/article/4917601.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 中国企业家杂志 ，编辑：米娜，作者：杨柳 卖掉过去积累的资产，偿还历史债务，却无法解决美邦的服装生意持续亏损的问题。 风口浪尖上，美特斯邦威（以下简称“美邦”）创始人周成建选择自己站出来。 12月27日晚7点，贵州毕节大方县，周成建在工厂一间新布置的展厅里开启了直播。而就在几天前，“美邦欠薪4个月”上了微博热搜。 他身穿美邦经典的格子衬",
-   "publishedAt": "2026-12-28T05:50:53.000Z",
-   "score": 91
-  },
-  {
-   "title": "2026年AI的钱，谁赚走了？",
-   "link": "https://www.huxiu.com/article/4917592.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 象限Trine ，作者：关注新科技的 2026年，全球科技公司都在做同一件事：花钱买算力。 英伟达卖GPU，台积电生产芯片，韩国厂商供应HBM，中国企业生产光模块，微软、亚马逊和谷歌则忙着建设数据中心。另一边，OpenAI、Anthropic以及中国的大模型公司，正在争夺用户和企业客户。 看起来，整个产业链都在分享AI的增长。 但翻开财",
-   "publishedAt": "2026-12-28T05:50:38.000Z",
-   "score": 91
-  },
-  {
-   "title": "全美顶级大学排名造假9年，学生怒了",
-   "link": "https://www.huxiu.com/article/4917599.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 谷雨星球 ，作者：Katrina 大家好，我是Katrina，一名留学生。 昨天睡前刷到一条有点炸裂的新闻，说南加大因排名造假翻车了，网上迅速一片哗然。 当地时间12月21日，洛杉矶联邦法院陪审团认定，南加大利用虚高的排名招揽学生，须向2000多名前学生支付超过2460万美元的赔偿金。目前，校方表示将提起上诉。 按理说，南加大作为美国著",
-   "publishedAt": "2026-12-28T05:42:53.000Z",
-   "score": 91
-  },
-  {
-   "title": "亲历一家企业的AI原生转型，十条最佳实践",
-   "link": "https://www.huxiu.com/article/4917591.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 困难问题 ，作者：Rocketmiao，头图来自：AI生成 过去一年，我在一家超级独角兽里支持领导推进 AI 组织的转型，也持续做了一些观察。2026 年，这个组织向 AI native 的转型取得了一些初步的成效，不便分享数据，但整体看： &bull; 收入更高。个别存量业务的探索取得了阶段性的成效。 &bull; 客户服务体验更好。",
-   "publishedAt": "2026-12-28T05:42:50.000Z",
-   "score": 91
-  },
-  {
-   "title": "才三十多岁，我已把支付宝调为长辈模式",
-   "link": "https://www.huxiu.com/article/4917598.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 商隐社 ，作者：浩然 每次战略转向，都在为解决上一个问题而制造新的复杂性。 本文为商隐社原创文章，转载请联系后台 支付宝最舒心的模式 前段时间，媒体报道称，支付宝APP首页常用栏出现一个名为“乐布丁”的入口，点进去不仅能免费看短剧，还能积攒“布丁币”，用于兑换闪购红包、出行券、电影票优惠等。 “乐布丁”运营主体为上海有好柿信息技术有限公",
-   "publishedAt": "2026-12-28T05:41:49.000Z",
-   "score": 91
-  },
-  {
-   "title": "燧原，不能只靠腾讯",
-   "link": "https://www.huxiu.com/article/4917590.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 象限Trine ，作者：关注新科技的 腾讯是燧原最重要的客户之一，也是重要股东。七年合作走向规模采购，既是国产AI芯片商业化的进展，也把客户集中度的问题摆到了台面上。 一份采购公告，让一家国产AI芯片公司的客户结构再次成为焦点。 12月26日，燧原科技披露关联交易公告：2026年1至11月，公司向腾讯系主体A销售产品、提供服务及其他相关",
-   "publishedAt": "2026-12-28T05:40:38.000Z",
-   "score": 91
-  },
-  {
-   "title": "印度举国扶持的AI独角兽，做起了中国大模型的“安装商”",
-   "link": "https://www.huxiu.com/article/4917597.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 科工力量 ，作者：沈见微 近日，印度政府公布了新一批研发创新基金支持项目。在入选的23家企业中，印度AI独角兽Sarvam获得了25亿卢比（约合人民币1.8亿元）的融资支持，与另一家企业并列首位。 就在前一天，印度媒体援引企业申报文件披露，Sarvam在截至今年3月底的财年中，营业收入仅为4.5亿卢比（约合人民币3240万元），净亏损却",
-   "publishedAt": "2026-12-28T05:37:48.000Z",
-   "score": 91
-  },
-  {
-   "title": "义乌老板娘的数字分身",
-   "link": "https://www.huxiu.com/article/4917596.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 经济观察报 ，作者：刘亚宁，原文标题：《义乌老板娘的数字分身｜我和我的AI搭子》 数字人始终是外贸生意的补充工具。姚宝娟认为，线上名片、短视频种草、品宣这类轻量化、标准化的推广场景，可以交给数字分身去承接。但它们替代不了线下沟通里的情绪和信任，而这恰恰是义乌外贸生意的根基。 编者按：2026年，AI正在真正深入各个行当，影响着千万家企业",
-   "publishedAt": "2026-12-28T05:28:25.000Z",
-   "score": 90
-  },
-  {
-   "title": "曾毓群的电池生意，开始往天上做了",
-   "link": "https://www.huxiu.com/article/4917594.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 象限Trine ，作者：关注新科技的 从汽车到飞机，宁德时代盯上的不只是一块电池，而是下一代交通工具的动力入口。 有一种交通工具，正在挑战电池行业最基本的商业常识。 汽车没电了，可以停在路边，叫拖车，甚至等一会儿再充电。 但如果一架载着乘客的电动飞行器，在几百米的空中遭遇电池故障，留给它的选择就少得多了。 所以，当宁德时代开始认真研究航",
-   "publishedAt": "2026-12-28T05:27:37.000Z",
-   "score": 90
-  },
-  {
-   "title": "微软CEO反思：AI黄金时代未必属于今天的人",
-   "link": "https://www.huxiu.com/article/4917585.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "2026年12月27日，微软CEO萨提亚&middot;纳德拉在X上发表长文《A Golden Age for the Living》 （《属于当代人的黄金时代》） ，借欧洲文艺复兴反思当下的AI革命。以下为全文翻译： 最近，我一直在读阿达&middot;帕尔默 （Ada Palmer） 的《发明文艺复兴：黄金时代的神话》 （Inventing the Re",
-   "publishedAt": "2026-12-28T05:25:31.000Z",
-   "score": 90
-  },
-  {
-   "title": "娃哈哈下沙基地复工未复产，员工工资仍是问号",
-   "link": "https://www.huxiu.com/article/4917589.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 界面新闻 ，作者：赵晓娟 12月28日是娃哈哈下沙生产基地复工的日期。上午10点左右，位于杭州钱塘区的娃哈哈下沙基地厂区内聚集了不少员工。界面新闻获得的现场照片显示，厂区道路上停放着多辆汽车，员工分散聚集在道路和绿化区域附近。 一名员工告诉界面新闻，上午9点左右，厂区内已经有不少工人，但当时还没有正式开工。到了上午10点，员工已经可以正",
-   "publishedAt": "2026-12-28T05:20:27.000Z",
-   "score": 90
+   "summary": "2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60",
+   "publishedAt": "2026-12-28T06:58:18.000Z",
+   "score": 60
   },
   {
    "title": "University of Arizona Systems Down After Cybersecurity Incident",
    "link": "https://it.arizona.edu/incident",
    "source": "Hacker News",
    "category": "开发者",
-   "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 57 # Comments: 4",
+   "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 210 # Comments: 23",
    "publishedAt": "2026-12-28T03:45:35.000Z",
-   "score": 90
+   "score": 60
   },
   {
-   "title": "我从来没看完过罗振宇的跨年演讲",
-   "link": "https://www.huxiu.com/article/4917558.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 扯氮集 ，作者：魏武挥二世，题图来自：视觉中国 一 我和罗振宇，很难讲是朋友，算是认识吧，属于见到会打个招呼寒暄几句的那种关系。 但我和他的一个合伙人，脱不花，大言不惭说一句，我认为是相当熟的朋友。最近老是在我们几个朋友的群里叨逼叨这件事，倒也不奇怪，这是他们的年度大戏。 罗振宇已经做了十一年的跨年演讲，我从未去过现场，也一次都没看完过",
-   "publishedAt": "2026-12-28T05:13:00.000Z",
-   "score": 89
-  },
-  {
-   "title": "工作后才发现，离家近也是一种高薪。",
-   "link": "https://www.huxiu.com/article/4917586.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： 猎聘 ，作者：福塔 12月26日，京冀首条跨省地铁22号线开通，从河北燕郊到北京朝阳CBD的红庙站，乘车时间约37分钟。 对于长期跨城通勤的人来说，少花一点时间在路上，意味着什么？ 可能是早上能多睡半个小时，不用一边挤地铁一边吃早餐；可能是晚上到家时，还能赶上一顿热乎的晚饭；也可能是终于有时间去健身、见朋友，或者什么都不做，只是安安静静",
-   "publishedAt": "2026-12-28T05:07:41.000Z",
-   "score": 89
-  },
-  {
-   "title": "全球金融系统遭遇AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
-   "link": "https://www.huxiu.com/article/4917583.html?f=rss",
-   "source": "虎嗅",
-   "category": "商业创投",
-   "summary": "本文来自微信公众号： AI前线 ，作者：冬梅，原文标题：《全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线》 持续近三个月的全球AI金融网络攻击潮，终于出现了中国大陆的首个公开典型案例。 12月24日夜间，国内银企直联业务遭遇新一轮网络攻击。黑客侵入企业内部的办公和财务系统，修改代码，随后通过企业平时用来支付货款、发放工资的通道，向银",
-   "publishedAt": "2026-12-28T05:00:40.000Z",
-   "score": 89
-  },
-  {
-   "title": "Show HN: Multiplayer ADE for Teams Alignment",
-   "link": "https://chord.xerus.ai",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collab",
-   "publishedAt": "2026-12-28T03:23:34.000Z",
-   "score": 88
+   "title": "Claude 客户端包含类木马的功能",
+   "link": "https://www.solidot.org/story?sid=86271",
+   "source": "Solidot",
+   "category": "科技数码",
+   "summary": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行",
+   "publishedAt": "2026-12-28T06:24:26.000Z",
+   "score": 59
   },
   {
    "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
@@ -581,7 +815,7 @@
    "category": "国际资讯",
    "summary": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
    "publishedAt": "2026-12-28T02:55:28.000Z",
-   "score": 87
+   "score": 58
   },
   {
    "title": "澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯",
@@ -590,34 +824,16 @@
    "category": "国际资讯",
    "summary": "烏克蘭領導人表示，該國已達成目標，將國產彈道導彈於年底前投入實戰運用。",
    "publishedAt": "2026-12-28T02:59:53.000Z",
-   "score": 87
+   "score": 58
   },
   {
    "title": "Writing Leads to Thinking",
    "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
    "source": "Hacker News",
    "category": "开发者",
-   "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 184 # ",
+   "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 741 # ",
    "publishedAt": "2026-12-28T02:59:06.000Z",
-   "score": 87
-  },
-  {
-   "title": "My Little Software Factory",
-   "link": "https://obryant.dev/p/little-software-factory/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://obryant.dev/p/little-software-factory/ Comments URL: https://news.ycombinator.com/item?id=51080911 Points: 45 # Comments: 20",
-   "publishedAt": "2026-12-28T02:42:00.000Z",
-   "score": 86
-  },
-  {
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 917 # Comments: 254",
-   "publishedAt": "2026-12-28T02:32:15.000Z",
-   "score": 86
+   "score": 58
   },
   {
    "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
@@ -626,70 +842,7 @@
    "category": "科技数码",
    "summary": "突破通用控制限制，让三指手势也能传递。<a href=\"https://sspai.com/post/121230\" target=\"_blank\">查看全文</a>",
    "publishedAt": "2026-12-28T03:33:59.000Z",
-   "score": 85
-  },
-  {
-   "title": "How to make atomically precise materials",
-   "link": "https://playground.thrice.me/mbe/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://playground.thrice.me/mbe/ Comments URL: https://news.ycombinator.com/item?id=51080516 Points: 18 # Comments: 4",
-   "publishedAt": "2026-12-28T01:53:02.000Z",
-   "score": 84
-  },
-  {
-   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-   "link": "https://arxiv.org/abs/2612.32252",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://arxiv.org/abs/2612.32252 Comments URL: https://news.ycombinator.com/item?id=51080492 Points: 75 # Comments: 38",
-   "publishedAt": "2026-12-28T01:49:16.000Z",
-   "score": 84
-  },
-  {
-   "title": "Ask HN: What are you building in your Christmas holidays?",
-   "link": "https://news.ycombinator.com/item?id=51080177",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're ",
-   "publishedAt": "2026-12-28T01:14:56.000Z",
-   "score": 82
-  },
-  {
-   "title": "Why people don't use RSS readers",
-   "link": "https://dynomight.net/feed-readers/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://dynomight.net/feed-readers/ Comments URL: https://news.ycombinator.com/item?id=51080118 Points: 107 # Comments: 44",
-   "publishedAt": "2026-12-28T01:08:01.000Z",
-   "score": 82
-  },
-  {
-   "title": "M4 Max on Linux: up to 2.8× the battery life",
-   "link": "https://axxzywastaken.github.io/aurora-feed/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 377 # Comments: 204",
-   "publishedAt": "2026-12-28T00:56:44.000Z",
-   "score": 82
-  },
-  {
-   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-   "link": "https://status.ansible.community",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://status.ansible.community Comments URL: https://news.ycombinator.com/item?id=51079983 Points: 124 # Comments: 48",
-   "publishedAt": "2026-12-28T00:46:43.000Z",
-   "score": 81
-  },
-  {
-   "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
-   "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "国际资讯",
-   "summary": "有專家警告，目前的資料外洩浪潮只屬第一波網絡攻擊，未來或會出現針對金融機構的第二波攻勢。",
-   "publishedAt": "2026-12-28T00:24:43.000Z",
-   "score": 80
+   "score": 56
   },
   {
    "title": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
@@ -698,7 +851,7 @@
    "category": "国际资讯",
    "summary": "2026年，中國政壇掀起高層反腐風暴，中美關係在緩和與科技競爭之間拉鋸，經濟轉型面臨考驗。回顧中國這一年的重大事件，梳理政治、經濟與社會的關鍵變化。",
    "publishedAt": "2026-12-28T00:24:56.000Z",
-   "score": 80
+   "score": 53
   },
   {
    "title": "Z世代、AI 與塔羅牌：透過聊天機器人尋求關係連結的年輕人",
@@ -707,43 +860,7 @@
    "category": "国际资讯",
    "summary": "使用人工智能進行塔羅牌占卜，是否已過於偏離這項活動所依循的傳統，甚至構成對傳統的不敬？",
    "publishedAt": "2026-12-28T00:25:21.000Z",
-   "score": 80
-  },
-  {
-   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-   "link": "https://echo.ls/smb1-ace/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://echo.ls/smb1-ace/ Comments URL: https://news.ycombinator.com/item?id=51079811 Points: 70 # Comments: 20",
-   "publishedAt": "2026-12-28T00:21:13.000Z",
-   "score": 80
-  },
-  {
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 101 # Comments:",
-   "publishedAt": "2026-12-28T00:19:36.000Z",
-   "score": 80
-  },
-  {
-   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-   "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 251 # Comments: 231",
-   "publishedAt": "2026-12-27T23:05:55.000Z",
-   "score": 77
-  },
-  {
-   "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-   "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/ Comments URL: https://news.ycombinator.com/item?id=51079145 Points: 53 # ",
-   "publishedAt": "2026-12-27T22:55:25.000Z",
-   "score": 76
+   "score": 53
   },
   {
    "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
@@ -752,7 +869,7 @@
    "category": "科技数码",
    "summary": "<p>国补带动销售超 2.4 万亿，将优化实施机制</p><p>黄仁勋称英伟达将成为前沿模型公司</p><p>北京移动默认关闭境外来电与短信接收功能</p><p>黑客借 AI 攻击银企直联账户，有企业被盗数百万元</p><p>央行发布多用途预付卡新规，首次将虚拟卡纳入监管</p><p>亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影</p><p>看看",
    "publishedAt": "2026-12-27T23:21:09.000Z",
-   "score": 73
+   "score": 49
   },
   {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -761,7 +878,7 @@
    "category": "商业创投",
    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
    "publishedAt": "2026-12-27T22:15:00.000Z",
-   "score": 67
+   "score": 45
   },
   {
    "title": "Tired of doomscrolling? Try these apps instead",
@@ -770,7 +887,7 @@
    "category": "商业创投",
    "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
    "publishedAt": "2026-12-27T22:00:00.000Z",
-   "score": 67
+   "score": 44
   },
   {
    "title": "Elizabeth Holmes has a new legal team",
@@ -779,16 +896,7 @@
    "category": "商业创投",
    "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
    "publishedAt": "2026-12-27T20:46:37.000Z",
-   "score": 64
-  },
-  {
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "link": "http://chunkofcoal.com/posts/gpu-json/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 540 # Comments: 95",
-   "publishedAt": "2026-12-27T16:51:00.000Z",
-   "score": 62
+   "score": 43
   },
   {
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -797,25 +905,7 @@
    "category": "商业创投",
    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
    "publishedAt": "2026-12-27T19:32:22.000Z",
-   "score": 61
-  },
-  {
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
-   "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 252 # Comments: 115",
-   "publishedAt": "2026-12-27T15:05:27.000Z",
-   "score": 59
-  },
-  {
-   "title": "Pulling up the ladder, locking down the future",
-   "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "source": "Hacker News",
-   "category": "开发者",
-   "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 1333 # Comments: ",
-   "publishedAt": "2026-12-27T15:02:38.000Z",
-   "score": 59
+   "score": 41
   },
   {
    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
@@ -824,7 +914,7 @@
    "category": "商业创投",
    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
    "publishedAt": "2026-12-27T17:18:49.000Z",
-   "score": 57
+   "score": 38
   },
   {
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -833,7 +923,7 @@
    "category": "商业创投",
    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at ris",
    "publishedAt": "2026-12-27T17:00:00.000Z",
-   "score": 56
+   "score": 37
   },
   {
    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
@@ -842,7 +932,7 @@
    "category": "商业创投",
    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 s",
    "publishedAt": "2026-12-27T16:00:00.000Z",
-   "score": 54
+   "score": 36
   },
   {
    "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
@@ -851,7 +941,7 @@
    "category": "商业创投",
    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along",
    "publishedAt": "2026-12-27T15:00:00.000Z",
-   "score": 53
+   "score": 35
   },
   {
    "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
@@ -860,7 +950,7 @@
    "category": "科技数码",
    "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My s",
    "publishedAt": "2026-12-27T14:00:00.000Z",
-   "score": 51
+   "score": 34
   },
   {
    "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
@@ -869,7 +959,7 @@
    "category": "科技数码",
    "summary": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而",
    "publishedAt": "2026-12-27T13:06:12.000Z",
-   "score": 49
+   "score": 33
   },
   {
    "title": "三省堂年度词是被 AI 超越的 Gyurareru",
@@ -878,7 +968,7 @@
    "category": "科技数码",
    "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新",
    "publishedAt": "2026-12-27T12:07:29.000Z",
-   "score": 48
+   "score": 32
   },
   {
    "title": "How China’s EVs became an existential threat to the US",
@@ -887,7 +977,7 @@
    "category": "科技数码",
    "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroi",
    "publishedAt": "2026-12-27T12:00:00.000Z",
-   "score": 48
+   "score": 32
   },
   {
    "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
@@ -896,7 +986,7 @@
    "category": "科技数码",
    "summary": "对 AI 辅助网络攻击的担忧意外推动施乐股价大幅上涨。部分企业高管已要求员工在发生可能的网络故障前，将重要文件打印出来。施乐受打印需求可能回升这一预期影响而股价在 2026 年 12 月 21 日飙升 42.7%。但施乐的股价已经跌至 1 美元以下，因此实际并没有上涨多少。2006 年 12 月，施乐股价约为 44.66 美元；而到 2026 年 12 月 ",
    "publishedAt": "2026-12-27T10:33:06.000Z",
-   "score": 45
+   "score": 30
   },
   {
    "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
@@ -905,7 +995,7 @@
    "category": "科技数码",
    "summary": "流行种子下载站 EZTV 被黑客入侵，基本上所有电视节目文件都被替换为 Windows 恶意程序。EZTV 网站托管的种子文件磁力链接被纂改指向恶意 .zip 文件。该 .zip 文件包含了一个 Windows 程序和一个 readme 文件。 VirusTotal 的自动化分析显示该 .zip 文件中隐藏的代码会从远程服务器下载第二个文件并运行。目前尚不清",
    "publishedAt": "2026-12-27T09:47:53.000Z",
-   "score": 44
+   "score": 29
   },
   {
    "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
@@ -914,7 +1004,7 @@
    "category": "科技数码",
    "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=\"https://sspai.com/post/121442\" target=\"_blank\">查看全文</a>",
    "publishedAt": "2026-12-27T07:30:07.000Z",
-   "score": 43
+   "score": 29
   },
   {
    "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
@@ -923,7 +1013,7 @@
    "category": "国际资讯",
    "summary": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
    "publishedAt": "2026-12-27T03:19:38.000Z",
-   "score": 40
+   "score": 26
   },
   {
    "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
@@ -932,7 +1022,7 @@
    "category": "国际资讯",
    "summary": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
    "publishedAt": "2026-12-27T02:05:49.000Z",
-   "score": 38
+   "score": 25
   },
   {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -941,7 +1031,7 @@
    "category": "商业创投",
    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five wor",
    "publishedAt": "2026-12-26T21:30:32.000Z",
-   "score": 29
+   "score": 20
   },
   {
    "title": "It’s a tough time for influencers",
@@ -950,7 +1040,7 @@
    "category": "商业创投",
    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
    "publishedAt": "2026-12-26T20:56:38.000Z",
-   "score": 29
+   "score": 19
   },
   {
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -959,7 +1049,7 @@
    "category": "商业创投",
    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
    "publishedAt": "2026-12-26T18:25:12.000Z",
-   "score": 27
+   "score": 18
   },
   {
    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -968,7 +1058,7 @@
    "category": "商业创投",
    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selecte",
    "publishedAt": "2026-12-26T16:00:00.000Z",
-   "score": 24
+   "score": 16
   },
   {
    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
@@ -977,7 +1067,7 @@
    "category": "商业创投",
    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
    "publishedAt": "2026-12-26T15:00:00.000Z",
-   "score": 24
+   "score": 16
   },
   {
    "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
@@ -986,7 +1076,7 @@
    "category": "科技数码",
    "summary": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙",
    "publishedAt": "2026-12-26T13:41:55.000Z",
-   "score": 23
+   "score": 15
   },
   {
    "title": "科学家发现幽门螺杆菌天然抗体",
@@ -995,25 +1085,7 @@
    "category": "科技数码",
    "summary": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Transl",
    "publishedAt": "2026-12-26T13:01:41.000Z",
-   "score": 22
-  },
-  {
-   "title": "One company says Congress just gave it a green light for deep-sea mining",
-   "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and",
-   "publishedAt": "2026-12-26T13:00:00.000Z",
-   "score": 22
-  },
-  {
-   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-   "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hour",
-   "publishedAt": "2026-12-26T12:00:00.000Z",
-   "score": 21
+   "score": 15
   },
   {
    "title": "孟加拉国麻疹疫情致 1468 人死亡",
@@ -1022,25 +1094,7 @@
    "category": "科技数码",
    "summary": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生",
    "publishedAt": "2026-12-26T09:47:36.000Z",
-   "score": 20
-  },
-  {
-   "title": "《哈利波特》電視劇首播：比電影更忠於原著，卻少了魔力？",
-   "link": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "国际资讯",
-   "summary": "距離首部《哈利波特》小說出版近30年，HBO新版電視劇正式登場。有粉絲盛讚新劇更忠於原著，人物刻畫也更細膩，但有劇評人認為它失去了電影版的魔力，甚至批評它不過是為了「圈錢」。",
-   "publishedAt": "2026-12-26T06:31:54.000Z",
-   "score": 20
-  },
-  {
-   "title": "從企鵝到昆蟲：認識2026年前不為人知的物種",
-   "link": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "国际资讯",
-   "summary": "每年，全球各地的科學家都會發現新的物種。這些動物都是新演化出來的生命形式嗎？科學家又是透過什麼程序，來確認這些動物界新成員的身分呢？",
-   "publishedAt": "2026-12-26T05:21:50.000Z",
-   "score": 19
+   "score": 13
   },
   {
    "title": "Freenet 1.0 释出",
@@ -1049,7 +1103,7 @@
    "category": "科技数码",
    "summary": "诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。F",
    "publishedAt": "2026-12-26T06:26:46.000Z",
-   "score": 18
+   "score": 12
   },
   {
    "title": "99 元，给新的一年留一点惊喜",
@@ -1058,7 +1112,7 @@
    "category": "科技数码",
    "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href=\"https://sspai.com/post/121563\" target=\"_blank\">查看全文</a>",
    "publishedAt": "2026-12-26T04:01:08.000Z",
-   "score": 17
+   "score": 12
   },
   {
    "title": "A look back at the European unicorns of 2026",
@@ -1067,7 +1121,7 @@
    "category": "商业创投",
    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
    "publishedAt": "2026-12-25T23:45:00.000Z",
-   "score": 14
+   "score": 9
   },
   {
    "title": "2026 was the year AI pace-quitting became a thing",
@@ -1076,7 +1130,7 @@
    "category": "商业创投",
    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward",
    "publishedAt": "2026-12-25T23:25:29.000Z",
-   "score": 14
+   "score": 9
   },
   {
    "title": "好奇号漫游车创造火星表面运行时长记录",
@@ -1085,61 +1139,7 @@
    "category": "科技数码",
    "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延",
    "publishedAt": "2026-12-25T16:09:56.000Z",
-   "score": 11
-  },
-  {
-   "title": "肯德基日本 1700 万 App 会员信息泄漏",
-   "link": "https://www.solidot.org/story?sid=86258",
-   "source": "Solidot",
-   "category": "科技数码",
-   "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因",
-   "publishedAt": "2026-12-25T15:09:44.000Z",
-   "score": 11
-  },
-  {
-   "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
-   "link": "https://www.solidot.org/story?sid=86257",
-   "source": "Solidot",
-   "category": "科技数码",
-   "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将",
-   "publishedAt": "2026-12-25T14:59:16.000Z",
-   "score": 11
-  },
-  {
-   "title": "本周看什么 | 最近值得一看的 10 部作品",
-   "link": "https://sspai.com/post/121577",
-   "source": "少数派",
-   "category": "科技数码",
-   "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...<a href=\"https://sspai.com/post/121577\" target=\"_blank\">查看全文</a>",
-   "publishedAt": "2026-12-25T10:03:41.000Z",
-   "score": 10
-  },
-  {
-   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He",
-   "publishedAt": "2026-12-25T13:00:00.000Z",
-   "score": 10
-  },
-  {
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But ",
-   "publishedAt": "2026-12-25T12:00:00.000Z",
-   "score": 10
-  },
-  {
-   "title": "Volkswagen is the canary in China’s automotive coal mine",
-   "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some hav",
-   "publishedAt": "2026-12-25T12:00:00.000Z",
-   "score": 10
+   "score": 7
   },
   {
    "title": "遊客談「海參崴是中國領土」遭俄罰款：一座城市的歷史與現實",
@@ -1148,34 +1148,16 @@
    "category": "国际资讯",
    "summary": "中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。",
    "publishedAt": "2026-12-25T10:08:52.000Z",
-   "score": 10
+   "score": 7
   },
   {
-   "title": "韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會",
-   "link": "https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "国际资讯",
-   "summary": "約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。",
-   "publishedAt": "2026-12-25T08:59:09.000Z",
-   "score": 10
-  },
-  {
-   "title": "招商银行否认客户信息泄漏",
-   "link": "https://www.solidot.org/story?sid=86256",
-   "source": "Solidot",
+   "title": "本周看什么 | 最近值得一看的 10 部作品",
+   "link": "https://sspai.com/post/121577",
+   "source": "少数派",
    "category": "科技数码",
-   "summary": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。",
-   "publishedAt": "2026-12-25T10:20:51.000Z",
-   "score": 9
-  },
-  {
-   "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
-   "link": "https://www.solidot.org/story?sid=86255",
-   "source": "Solidot",
-   "category": "科技数码",
-   "summary": "安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，1",
-   "publishedAt": "2026-12-25T09:16:33.000Z",
-   "score": 9
+   "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...<a href=\"https://sspai.com/post/121577\" target=\"_blank\">查看全文</a>",
+   "publishedAt": "2026-12-25T10:03:41.000Z",
+   "score": 6
   },
   {
    "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
@@ -1184,7 +1166,7 @@
    "category": "科技数码",
    "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...<a href=\"https://sspai.com/post/121353\" target=\"_blank\">查看全文</a>",
    "publishedAt": "2026-12-25T07:00:00.000Z",
-   "score": 9
+   "score": 6
   },
   {
    "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
@@ -1193,7 +1175,16 @@
    "category": "国际资讯",
    "summary": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
    "publishedAt": "2026-12-25T07:16:18.000Z",
-   "score": 9
+   "score": 6
+  },
+  {
+   "title": "韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會",
+   "link": "https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "国际资讯",
+   "summary": "約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。",
+   "publishedAt": "2026-12-25T08:59:09.000Z",
+   "score": 6
   },
   {
    "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
@@ -1202,7 +1193,7 @@
    "category": "国际资讯",
    "summary": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
    "publishedAt": "2026-12-25T07:43:37.000Z",
-   "score": 9
+   "score": 6
   },
   {
    "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
@@ -1211,43 +1202,7 @@
    "category": "开发者",
    "summary": "This holiday season, give the gift of repairability.",
    "publishedAt": "2026-12-25T11:00:28.000Z",
-   "score": 9
-  },
-  {
-   "title": "英国实体媒介销量大幅增长",
-   "link": "https://www.solidot.org/story?sid=86254",
-   "source": "Solidot",
-   "category": "科技数码",
-   "summary": "可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两年前增长 32%；磁带销量比去年增长 20%，比两年前增长 ",
-   "publishedAt": "2026-12-25T07:44:25.000Z",
-   "score": 8
-  },
-  {
-   "title": "大语言模型会在患者抵触时放弃安全医疗建议",
-   "link": "https://www.solidot.org/story?sid=86253",
-   "source": "Solidot",
-   "category": "科技数码",
-   "summary": "根据《科学》上的一项研究，最初能提供合理医疗建议的大语言模型会在患者提出反驳时放弃原有建议，这可能让用户面临风险。研究人员对来自 9 家开发商的 13 个人工智能模型进行了测试；结果发现，面对患者的抗拒，每款模型最终都会推翻合理的医疗建议，在涉及医疗急救和自杀行为的场景中也不例外。随着人工智能聊天机器人日益成为医疗信息的常见来源，数以百万计的人正转而求助它们",
-   "publishedAt": "2026-12-25T07:10:33.000Z",
-   "score": 8
-  },
-  {
-   "title": "anacron 自 2025 年 12 月以来的版本被植入了后门",
-   "link": "https://www.solidot.org/story?sid=86252",
-   "source": "Solidot",
-   "category": "科技数码",
-   "summary": "还记得 xz 后门事件吗？一位筋疲力尽的开源项目维护者遇到了一位热心者，没想到这位热心者别有用心。现在 anacron 项目发生了同样的情况，而且这位别有用心的人还成功了。anacron 是一个广泛使用的任务调度器，2025 年 11 月 18 日有人向维护者递交了一个补丁“anacron: Add support for checking scripts”",
-   "publishedAt": "2026-12-25T06:49:11.000Z",
-   "score": 8
-  },
-  {
-   "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
-   "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "category": "国际资讯",
-   "summary": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
-   "publishedAt": "2026-12-25T02:51:25.000Z",
-   "score": 8
+   "score": 6
   },
   {
    "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
@@ -1256,7 +1211,7 @@
    "category": "科技数码",
    "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。<a href=\"https://sspai.com/post/119962\" target=\"_blank\">查看全文</a>",
    "publishedAt": "2026-12-25T02:24:53.000Z",
-   "score": 7
+   "score": 5
   },
   {
    "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
@@ -1265,7 +1220,16 @@
    "category": "科技数码",
    "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=\"https://sspai.com/post/121513\" target=\"_blank\">查看全文</a>",
    "publishedAt": "2026-12-25T00:49:03.000Z",
-   "score": 7
+   "score": 5
+  },
+  {
+   "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
+   "link": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "国际资讯",
+   "summary": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
+   "publishedAt": "2026-12-25T02:51:25.000Z",
+   "score": 5
   },
   {
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -1274,7 +1238,7 @@
    "category": "商业创投",
    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over",
    "publishedAt": "2026-12-24T22:32:42.000Z",
-   "score": 6
+   "score": 4
   },
   {
    "title": "科技爱好者周刊（第 425 期）：数学末日",
@@ -1283,70 +1247,7 @@
    "category": "开发者",
    "summary": "这里记录每周值得分享的科技内容，周五发布。...",
    "publishedAt": "2026-12-25T00:21:46.000Z",
-   "score": 6
-  },
-  {
-   "title": "Anthropic 新模型拒绝回答数学问题",
-   "link": "https://www.solidot.org/story?sid=86251",
-   "source": "Solidot",
-   "category": "科技数码",
-   "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Li",
-   "publishedAt": "2026-12-24T16:22:35.000Z",
-   "score": 5
-  },
-  {
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it cal",
-   "publishedAt": "2026-12-24T18:00:00.000Z",
-   "score": 5
-  },
-  {
-   "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-   "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub ",
-   "publishedAt": "2026-12-24T15:30:00.000Z",
-   "score": 5
-  },
-  {
-   "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-   "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-   "source": "TechCrunch",
-   "category": "商业创投",
-   "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-   "publishedAt": "2026-12-24T16:38:02.000Z",
-   "score": 5
-  },
-  {
-   "title": "Why tech made us feel insane this year",
-   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-   "source": "TechCrunch",
-   "category": "商业创投",
-   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-   "publishedAt": "2026-12-24T16:01:28.000Z",
-   "score": 5
-  },
-  {
-   "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-   "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-   "source": "TechCrunch",
-   "category": "商业创投",
-   "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-   "publishedAt": "2026-12-24T15:40:17.000Z",
-   "score": 5
-  },
-  {
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "category": "商业创投",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "publishedAt": "2026-12-24T15:00:00.000Z",
-   "score": 5
+   "score": 4
   },
   {
    "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -1355,7 +1256,7 @@
    "category": "开发者",
    "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
    "publishedAt": "2026-12-24T18:44:38.000Z",
-   "score": 5
+   "score": 4
   },
   {
    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -1364,34 +1265,7 @@
    "category": "开发者",
    "summary": "Watching Earth from spacecraft to understand what living planets look like.",
    "publishedAt": "2026-12-24T15:00:23.000Z",
-   "score": 5
-  },
-  {
-   "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-   "link": "https://sspai.com/post/121231",
-   "source": "少数派",
-   "category": "科技数码",
-   "summary": "我想了半天，觉得无论如何，得能自己上厕所。<a href=\"https://sspai.com/post/121231\" target=\"_blank\">查看全文</a>",
-   "publishedAt": "2026-12-24T09:30:00.000Z",
-   "score": 4
-  },
-  {
-   "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-   "link": "https://sspai.com/post/121329",
-   "source": "少数派",
-   "category": "科技数码",
-   "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。<a href=\"https://sspai.com/post/121329\" target=\"_blank\">查看全文</a>",
-   "publishedAt": "2026-12-24T07:00:00.000Z",
-   "score": 4
-  },
-  {
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge",
-   "category": "科技数码",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they w",
-   "publishedAt": "2026-12-24T13:08:03.000Z",
-   "score": 4
+   "score": 3
   },
   {
    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
@@ -1400,7 +1274,7 @@
    "category": "开发者",
    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
    "publishedAt": "2026-12-24T13:00:41.000Z",
-   "score": 4
+   "score": 3
   },
   {
    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -1409,7 +1283,7 @@
    "category": "开发者",
    "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
    "publishedAt": "2026-12-24T12:00:10.000Z",
-   "score": 4
+   "score": 3
   },
   {
    "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
@@ -1418,7 +1292,106 @@
    "category": "国际资讯",
    "summary": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
    "publishedAt": "2026-12-24T00:19:24.000Z",
-   "score": 3
+   "score": 2
+  },
+  {
+   "title": "In Memoriam: Our top 12 Clint Eastwood films",
+   "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+   "publishedAt": "2026-12-23T23:10:59.000Z",
+   "score": 2
+  },
+  {
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+   "publishedAt": "2026-12-23T21:00:50.000Z",
+   "score": 2
+  },
+  {
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+   "publishedAt": "2026-12-23T19:00:10.000Z",
+   "score": 2
+  },
+  {
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Without good prompts, AI writes too many words too quickly.",
+   "publishedAt": "2026-12-23T18:30:32.000Z",
+   "score": 2
+  },
+  {
+   "title": "Hundreds of papers include randomly generated data",
+   "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Only a subset of cases present the random data as genuine, though.",
+   "publishedAt": "2026-12-23T17:50:51.000Z",
+   "score": 2
+  },
+  {
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+   "publishedAt": "2026-12-23T17:22:03.000Z",
+   "score": 2
+  },
+  {
+   "title": "Roku's home screen is recommending Fox apps following acquisition",
+   "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Users can opt out of recommendations.",
+   "publishedAt": "2026-12-23T17:20:38.000Z",
+   "score": 2
+  },
+  {
+   "title": "美國通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+   "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "category": "国际资讯",
+   "summary": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+   "publishedAt": "2026-12-23T03:34:21.000Z",
+   "score": 1
+  },
+  {
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+   "publishedAt": "2026-12-23T16:01:07.000Z",
+   "score": 1
+  },
+  {
+   "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+   "link": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+   "publishedAt": "2026-12-23T15:34:47.000Z",
+   "score": 1
+  },
+  {
+   "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+   "link": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+   "source": "Ars Technica",
+   "category": "开发者",
+   "summary": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+   "publishedAt": "2026-12-23T15:30:14.000Z",
+   "score": 1
   }
  ]
 }
